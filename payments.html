@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+
+    <div class="lb-dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="lb-sidebar" id="lbSidebar">
+
+            <div class="lb-sidebar-logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                </a>
+            </div>
+
+            <div class="lb-sidebar-menu-area">
+
+                <nav class="lb-sidebar-nav">
+                    <a href="dashboard.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-pie-chart"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+
+                    <a href="my-appointments.html" class="lb-sidebar-link">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>My Appointments</span>
+                    </a>
+
+                    <a href="vaccination-tracker.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-syringe"></i>
+                        <span>Vaccination Schedule</span>
+                    </a>
+
+                    <a href="growth-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Growth Records</span>
+                    </a>
+
+                    <a href="health-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-file-medical"></i>
+                        <span>Health Records</span>
+                    </a>
+
+                    <a href="payments.html" class="lb-sidebar-link active">
+                        <i class="fa-regular fa-credit-card"></i>
+                        <span>Payments</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="lb-sidebar-bottom">
+
+                <button class="lb-logout-btn" id="lbLogoutBtn" type="button">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- SIDEBAR OVERLAY -->
+        <div class="lb-sidebar-overlay" id="lbSidebarOverlay"></div>
+
+        <!-- MAIN AREA -->
+        <main class="lb-dashboard-main">
+
+            <!-- FIXED HEADER -->
+            <header class="lb-dashboard-header">
+
+                <div class="lb-header-left">
+                    <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Toggle sidebar"
+                        aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div class="lb-header-heading">
+                        <h1>Payments</h1>
+                    </div>
+                </div>
+
+                <div class="lb-header-right">
+
+                    <button class="lb-header-icon-btn lb-notification-btn" type="button" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="lb-notification-count">3</span>
+                    </button>
+
+
+                    <button class="lb-header-icon-btn" id="lbThemeToggle" type="button" aria-label="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <button class="lb-header-icon-btn" id="lbRtlToggle" type="button" aria-label="Toggle RTL direction">
+                        <i class="fa-solid fa-right-left"></i>
+                    </button>
+
+                    <div class="lb-parent-profile">
+                        <img src="images/parent-profile.jpg" alt="Parent profile">
+                        <div class="lb-parent-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Parent Account</span>
+                        </div>
+                    </div>
+
+                </div>
+            </header>
+
+            <!-- DASHBOARD CONTENT PLACEHOLDER -->
+            <section class="lb-dashboard-content">
+
+                <div class="lb-payments-page">
+
+                    <!-- SECTION 1: PAYMENT OVERVIEW -->
+                    <section class="lb-pay-overview">
+
+                        <div class="lb-pay-heading">
+                            <div>
+                                <span class="lb-pay-eyebrow">PAYMENT CENTER</span>
+                                <h2>Payments & Billing</h2>
+                                <p>Manage your child's appointment payments and billing details.</p>
+                            </div>
+                            <span class="lb-pay-demo-label">
+                                <i class="fas fa-shield-alt"></i> Demo Account
+                            </span>
+                        </div>
+
+                        <div class="lb-pay-summary-grid">
+
+                            <div class="lb-pay-summary-card">
+                                <div class="lb-pay-summary-top">
+                                    <div class="lb-pay-summary-icon paid">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <span>Total Paid</span>
+                                </div>
+                                <h3>₹4,500</h3>
+                                <p>Across completed transactions</p>
+                            </div>
+
+                            <div class="lb-pay-summary-card">
+                                <div class="lb-pay-summary-top">
+                                    <div class="lb-pay-summary-icon pending">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <span>Pending Amount</span>
+                                </div>
+                                <h3>₹1,500</h3>
+                                <p>Payment awaiting completion</p>
+                            </div>
+
+                            <div class="lb-pay-summary-card">
+                                <div class="lb-pay-summary-top">
+                                    <div class="lb-pay-summary-icon transactions">
+                                        <i class="fas fa-receipt"></i>
+                                    </div>
+                                    <span>Transactions</span>
+                                </div>
+                                <h3>04</h3>
+                                <p>Total payment records</p>
+                            </div>
+
+                        </div>
+
+                        <!-- NEXT PAYMENT -->
+                        <div class="lb-pay-next-card">
+
+                            <div class="lb-pay-next-main">
+                                <div class="lb-pay-next-icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </div>
+
+                                <div>
+                                    <span class="lb-pay-next-label">UPCOMING PAYMENT</span>
+                                    <h3>General Health Checkup</h3>
+                                    <p><i class="fas fa-user-md"></i> Dr. Ananya Sharma</p>
+                                    <p><i class="fas fa-calendar-alt"></i> December 05, 2026 · 10:30 AM</p>
+                                </div>
+                            </div>
+
+                            <div class="lb-pay-next-amount">
+                                <span>Amount Due</span>
+                                <h3>₹1,500</h3>
+                                <span class="lb-pay-due-status">Due December 05, 2026</span>
+                            </div>
+
+                            <button class="lb-pay-now-btn" id="lbPayNowBtn">
+                                Pay Now <i class="fas fa-arrow-right"></i>
+                            </button>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 2: PAYMENT HISTORY -->
+                    <section class="lb-pay-history-section">
+
+                        <div class="lb-pay-section-heading">
+                            <div>
+                                <span class="lb-pay-eyebrow">TRANSACTION DETAILS</span>
+                                <h3>Payment History</h3>
+                                <p>View and manage your previous payment records.</p>
+                            </div>
+
+                            <span class="lb-pay-history-count" id="lbPayHistoryCount">
+                                4 Transactions
+                            </span>
+                        </div>
+
+                        <div class="lb-pay-history-toolbar">
+
+                            <div class="lb-pay-search">
+                                <i class="fas fa-search"></i>
+                                <input type="text" id="lbPaySearch" placeholder="Search transactions...">
+                            </div>
+
+                            <select id="lbPayStatusFilter">
+                                <option value="all">All Payments</option>
+                                <option value="paid">Completed</option>
+                                <option value="pending">Pending</option>
+                                <option value="failed">Failed</option>
+                            </select>
+
+                        </div>
+
+                        <div class="lb-pay-table-wrapper">
+                            <table class="lb-pay-table">
+
+                                <thead>
+                                    <tr>
+                                        <th>Transaction ID</th>
+                                        <th>Description</th>
+                                        <th>Date</th>
+                                        <th>Payment Method</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="lbPayHistoryBody">
+
+                                    <tr data-status="paid"
+                                        data-search="LB20261120 general health checkup consultation upi">
+                                        <td><strong>#LB20261120</strong></td>
+                                        <td>General Health Checkup</td>
+                                        <td>Nov 20, 2026</td>
+                                        <td><i class="fas fa-mobile-alt"></i> UPI</td>
+                                        <td class="lb-pay-amount">₹1,200</td>
+                                        <td><span class="lb-pay-status paid">Completed</span></td>
+                                        <td>
+                                            <button class="lb-pay-view-btn" data-payment="0">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr data-status="paid" data-search="LB20261015 nutrition consultation card">
+                                        <td><strong>#LB20261015</strong></td>
+                                        <td>Nutrition Consultation</td>
+                                        <td>Oct 15, 2026</td>
+                                        <td><i class="far fa-credit-card"></i> Card</td>
+                                        <td class="lb-pay-amount">₹900</td>
+                                        <td><span class="lb-pay-status paid">Completed</span></td>
+                                        <td>
+                                            <button class="lb-pay-view-btn" data-payment="1">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr data-status="paid" data-search="LB20260908 vaccination followup netbanking">
+                                        <td><strong>#LB20260908</strong></td>
+                                        <td>Vaccination Follow-up</td>
+                                        <td>Sep 08, 2026</td>
+                                        <td><i class="fas fa-university"></i> Net Banking</td>
+                                        <td class="lb-pay-amount">₹1,400</td>
+                                        <td><span class="lb-pay-status paid">Completed</span></td>
+                                        <td>
+                                            <button class="lb-pay-view-btn" data-payment="2">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr data-status="pending" data-search="LB20261205 general health checkup upi">
+                                        <td><strong>#LB20261205</strong></td>
+                                        <td>General Health Checkup</td>
+                                        <td>Dec 05, 2026</td>
+                                        <td><i class="fas fa-mobile-alt"></i> UPI</td>
+                                        <td class="lb-pay-amount">₹1,500</td>
+                                        <td><span class="lb-pay-status pending">Pending</span></td>
+                                        <td>
+                                            <button class="lb-pay-view-btn" data-payment="3">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <div class="lb-pay-empty" id="lbPayEmpty" hidden>
+                            <i class="fas fa-receipt"></i>
+                            <h4>No Transactions Found</h4>
+                            <p>Try searching with a different keyword or status.</p>
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 3: PAYMENT METHODS & BILLING -->
+                    <section class="lb-pay-settings-section">
+
+                        <div class="lb-pay-section-heading">
+                            <div>
+                                <span class="lb-pay-eyebrow">ACCOUNT PREFERENCES</span>
+                                <h3>Payment Methods & Billing</h3>
+                                <p>Review your saved payment preference and billing information.</p>
+                            </div>
+                        </div>
+
+                        <div class="lb-pay-settings-grid">
+
+                            <!-- PAYMENT METHOD -->
+                            <div class="lb-pay-method-card">
+
+                                <div class="lb-pay-card-heading">
+                                    <div>
+                                        <h4>Preferred Payment Method</h4>
+                                        <p>Your selected payment preference</p>
+                                    </div>
+                                    <i class="fas fa-wallet"></i>
+                                </div>
+
+                                <div class="lb-pay-method-option">
+                                    <div class="lb-pay-method-icon">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+
+                                    <div class="lb-pay-method-info">
+                                        <h5>UPI Payment</h5>
+                                        <p>Use UPI when completing a payment</p>
+                                    </div>
+
+                                    <span class="lb-pay-preferred">Preferred</span>
+                                </div>
+
+                                <div class="lb-pay-method-note">
+                                    <i class="fas fa-info-circle"></i>
+                                    No actual payment credentials are stored in this demo.
+                                </div>
+
+                                <button class="lb-pay-method-btn" id="lbPayMethodBtn">
+                                    Change Preference
+                                </button>
+
+                            </div>
+
+
+                            <!-- BILLING INFORMATION -->
+                            <div class="lb-pay-billing-card">
+
+                                <div class="lb-pay-card-heading">
+                                    <div>
+                                        <h4>Billing Information</h4>
+                                        <p>Parent account billing details</p>
+                                    </div>
+                                    <i class="fas fa-file-invoice"></i>
+                                </div>
+
+                                <div class="lb-pay-billing-details">
+
+                                    <div>
+                                        <span>Parent Name</span>
+                                        <strong>Priya Sharma</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Email Address</span>
+                                        <strong>priya@example.com</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Phone Number</span>
+                                        <strong>+91 98765 43210</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Billing Country</span>
+                                        <strong>India</strong>
+                                    </div>
+
+                                </div>
+
+                                <button class="lb-pay-billing-btn" id="lbPayBillingBtn">
+                                    <i class="fas fa-edit"></i> Edit Billing Details
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="lb-pay-security-note">
+                            <div class="lb-pay-security-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Your Payment Information Matters</h4>
+                                <p>Never share your UPI PIN, OTP, card PIN or banking password with anyone.</p>
+                            </div>
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- PAYMENT DETAILS MODAL -->
+                <div class="lb-pay-modal" id="lbPayModal">
+                    <div class="lb-pay-modal-content">
+
+                        <button class="lb-pay-modal-close" id="lbPayModalClose">
+                            <i class="fas fa-times"></i>
+                        </button>
+
+                        <div class="lb-pay-modal-icon">
+                            <i class="fas fa-receipt"></i>
+                        </div>
+
+                        <h3 id="lbPayModalTitle">Payment Details</h3>
+                        <div id="lbPayModalBody"></div>
+
+                        <button class="lb-pay-modal-done" id="lbPayModalDone">
+                            Close
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- PAYMENT PREFERENCE MODAL -->
+                <div class="lb-pay-modal" id="lbPayPreferenceModal">
+                    <div class="lb-pay-modal-content">
+
+                        <button class="lb-pay-modal-close" id="lbPayPreferenceClose">
+                            <i class="fas fa-times"></i>
+                        </button>
+
+                        <h3>Payment Preference</h3>
+                        <p class="lb-pay-modal-description">Choose your preferred payment option.</p>
+
+                        <label class="lb-pay-preference-option">
+                            <input type="radio" name="lbPayPreference" value="UPI" checked>
+                            <span><i class="fas fa-mobile-alt"></i> UPI</span>
+                        </label>
+
+                        <label class="lb-pay-preference-option">
+                            <input type="radio" name="lbPayPreference" value="Credit / Debit Card">
+                            <span><i class="far fa-credit-card"></i> Credit / Debit Card</span>
+                        </label>
+
+                        <label class="lb-pay-preference-option">
+                            <input type="radio" name="lbPayPreference" value="Net Banking">
+                            <span><i class="fas fa-university"></i> Net Banking</span>
+                        </label>
+
+                        <button class="lb-pay-modal-done" id="lbPayPreferenceSave">
+                            Save Preference
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- BILLING EDIT MODAL -->
+                <div class="lb-pay-modal" id="lbPayBillingModal">
+                    <div class="lb-pay-modal-content">
+
+                        <button class="lb-pay-modal-close" id="lbPayBillingClose">
+                            <i class="fas fa-times"></i>
+                        </button>
+
+                        <h3>Edit Billing Details</h3>
+
+                        <form id="lbPayBillingForm">
+
+                            <label class="lb-pay-form-label" for="lbPayParentName">Parent Name</label>
+                            <input class="lb-pay-form-input" id="lbPayParentName" value="Priya Sharma" required>
+
+                            <label class="lb-pay-form-label" for="lbPayEmail">Email Address</label>
+                            <input class="lb-pay-form-input" id="lbPayEmail" type="email" value="priya@example.com"
+                                required>
+
+                            <label class="lb-pay-form-label" for="lbPayPhone">Phone Number</label>
+                            <input class="lb-pay-form-input" id="lbPayPhone" type="tel" value="+91 98765 43210"
+                                required>
+
+                            <button class="lb-pay-modal-done" type="submit">
+                                Save Changes
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+
+                <!-- PAYMENT TOAST -->
+                <div class="lb-pay-toast" id="lbPayToast">
+                    <i class="fas fa-check-circle"></i>
+                    <span id="lbPayToastMessage">Updated successfully.</span>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- LOGOUT CONFIRMATION POPUP -->
+    <div class="lb-modal-overlay" id="lbLogoutModal">
+        <div class="lb-logout-modal" role="dialog" aria-modal="true" aria-labelledby="lbLogoutTitle">
+
+            <div class="lb-logout-modal-icon">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </div>
+
+            <h3 id="lbLogoutTitle">Are You Sure?</h3>
+            <p>Do you really want to log out of your parent account?</p>
+
+            <div class="lb-logout-modal-actions">
+                <button type="button" class="lb-logout-cancel" id="lbCancelLogout">
+                    No, Stay
+                </button>
+                <button type="button" class="lb-logout-confirm" id="lbConfirmLogout">
+                    Yes, Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+
+    <div class="lb-dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="lb-sidebar" id="lbSidebar">
+
+            <div class="lb-sidebar-logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                </a>
+            </div>
+
+            <div class="lb-sidebar-menu-area">
+
+                <nav class="lb-sidebar-nav">
+                    <a href="dashboard.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-pie-chart"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+
+                    <a href="my-appointments.html" class="lb-sidebar-link">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>My Appointments</span>
+                    </a>
+
+                    <a href="vaccination-tracker.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-syringe"></i>
+                        <span>Vaccination Schedule</span>
+                    </a>
+
+                    <a href="growth-records.html" class="lb-sidebar-link active">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Growth Records</span>
+                    </a>
+
+                    <a href="health-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-file-medical"></i>
+                        <span>Health Records</span>
+                    </a>
+
+                    <a href="payments.html" class="lb-sidebar-link">
+                        <i class="fa-regular fa-credit-card"></i>
+                        <span>Payments</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="lb-sidebar-bottom">
+
+                <button class="lb-logout-btn" id="lbLogoutBtn" type="button">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- SIDEBAR OVERLAY -->
+        <div class="lb-sidebar-overlay" id="lbSidebarOverlay"></div>
+
+        <!-- MAIN AREA -->
+        <main class="lb-dashboard-main">
+
+            <!-- FIXED HEADER -->
+            <header class="lb-dashboard-header">
+
+                <div class="lb-header-left">
+                    <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Toggle sidebar"
+                        aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div class="lb-header-heading">
+                        <h1>Growth Records</h1>
+                    </div>
+                </div>
+
+                <div class="lb-header-right">
+
+                    <button class="lb-header-icon-btn lb-notification-btn" type="button" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="lb-notification-count">3</span>
+                    </button>
+
+
+                    <button class="lb-header-icon-btn" id="lbThemeToggle" type="button" aria-label="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <button class="lb-header-icon-btn" id="lbRtlToggle" type="button" aria-label="Toggle RTL direction">
+                        <i class="fa-solid fa-right-left"></i>
+                    </button>
+
+                    <div class="lb-parent-profile">
+                        <img src="images/parent-profile.jpg" alt="Parent profile">
+                        <div class="lb-parent-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Parent Account</span>
+                        </div>
+                    </div>
+
+                </div>
+            </header>
+
+            <!-- DASHBOARD CONTENT PLACEHOLDER -->
+            <section class="lb-dashboard-content">
+
+
+                <div class="lb-growth-page">
+
+                    <!-- SECTION 1: CHILD GROWTH OVERVIEW -->
+                    <section class="lb-growth-overview">
+
+                        <div class="lb-growth-heading">
+                            <div>
+                                <span class="lb-growth-eyebrow">CHILD DEVELOPMENT TRACKER</span>
+                                <h2>Growth Records</h2>
+                                <p>Follow your child's growth journey and track important measurements.</p>
+                            </div>
+
+                            <div class="lb-growth-child-select">
+                                <label for="lbGrowthChild">Select Child</label>
+                                <select id="lbGrowthChild">
+                                    <option value="aarav">Aarav Sharma</option>
+                                    <option value="diya">Diya Sharma</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="lb-growth-profile-card">
+
+                            <div class="lb-growth-profile">
+                                <div class="lb-growth-avatar">
+                                    <img src="images/child-avatar.jpg" alt="Child profile">
+                                </div>
+
+                                <div>
+                                    <span class="lb-growth-profile-label">GROWTH PROFILE</span>
+                                    <h3 id="lbGrowthChildName">Aarav Sharma</h3>
+                                    <p id="lbGrowthChildAge">2 Years 4 Months · Male</p>
+                                    <span class="lb-growth-updated">
+                                        <i class="fas fa-clock"></i>
+                                        Last updated: November 20, 2026
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="lb-growth-measurements">
+
+                                <div class="lb-growth-measure-card">
+                                    <div class="lb-growth-measure-icon height">
+                                        <i class="fas fa-ruler-vertical"></i>
+                                    </div>
+                                    <div>
+                                        <span>Current Height</span>
+                                        <h3 id="lbGrowthHeight">88 <small>cm</small></h3>
+                                    </div>
+                                </div>
+
+                                <div class="lb-growth-measure-card">
+                                    <div class="lb-growth-measure-icon weight">
+                                        <i class="fas fa-weight"></i>
+                                    </div>
+                                    <div>
+                                        <span>Current Weight</span>
+                                        <h3 id="lbGrowthWeight">12.4 <small>kg</small></h3>
+                                    </div>
+                                </div>
+
+                                <div class="lb-growth-measure-card">
+                                    <div class="lb-growth-measure-icon bmi">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div>
+                                        <span>BMI</span>
+                                        <h3 id="lbGrowthBMI">16.0</h3>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="lb-growth-info-note">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Measurements shown are sample values. Growth interpretation should be done by a qualified
+                                pediatrician using age- and sex-specific growth charts.</p>
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 2: GROWTH PROGRESS -->
+                    <section class="lb-growth-chart-section">
+
+                        <div class="lb-growth-section-heading">
+                            <div>
+                                <span class="lb-growth-eyebrow">GROWTH MONITORING</span>
+                                <h3>Growth Progress</h3>
+                                <p>View your child's recorded height and weight over time.</p>
+                            </div>
+
+                            <div class="lb-growth-chart-tabs">
+                                <button class="lb-growth-tab active" data-chart="weight">Weight</button>
+                                <button class="lb-growth-tab" data-chart="height">Height</button>
+                            </div>
+                        </div>
+
+                        <div class="lb-growth-chart-card">
+
+                            <div class="lb-growth-chart-top">
+                                <div>
+                                    <span id="lbGrowthChartLabel">Weight History</span>
+                                    <h3 id="lbGrowthChartValue">12.4 kg</h3>
+                                </div>
+
+                                <select id="lbGrowthPeriod">
+                                    <option value="all">All Records</option>
+                                    <option value="recent">Recent Records</option>
+                                </select>
+                            </div>
+
+                            <div class="lb-growth-chart-area">
+                                <div class="lb-growth-y-labels" id="lbGrowthYAxis">
+                                    <span>14 kg</span>
+                                    <span>12 kg</span>
+                                    <span>10 kg</span>
+                                    <span>8 kg</span>
+                                </div>
+
+                                <div class="lb-growth-chart-plot">
+                                    <div class="lb-growth-grid-lines">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+
+                                    <svg id="lbGrowthChartSvg" viewBox="0 0 600 230" preserveAspectRatio="none"
+                                        role="img" aria-label="Child growth trend chart">
+
+                                        <defs>
+                                            <linearGradient id="lbGrowthFill" x1="0" y1="0" x2="0" y2="1">
+                                                <stop offset="0%" stop-color="#E5B84D" stop-opacity=".28" />
+                                                <stop offset="100%" stop-color="#E5B84D" stop-opacity="0" />
+                                            </linearGradient>
+                                        </defs>
+
+                                        <path id="lbGrowthChartArea"
+                                            d="M0 180 L150 150 L300 115 L450 80 L600 45 L600 230 L0 230 Z"
+                                            fill="url(#lbGrowthFill)" />
+
+                                        <polyline id="lbGrowthChartLine" points="0,180 150,150 300,115 450,80 600,45"
+                                            fill="none" stroke="#C79529" stroke-width="4" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+
+                                        <g id="lbGrowthChartPoints" fill="#193B55">
+                                            <circle cx="0" cy="180" r="5" />
+                                            <circle cx="150" cy="150" r="5" />
+                                            <circle cx="300" cy="115" r="5" />
+                                            <circle cx="450" cy="80" r="5" />
+                                            <circle cx="600" cy="45" r="5" />
+                                        </g>
+                                    </svg>
+
+                                    <div class="lb-growth-x-labels" id="lbGrowthXAxis">
+                                        <span>Jan</span>
+                                        <span>Mar</span>
+                                        <span>May</span>
+                                        <span>Aug</span>
+                                        <span>Nov</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="lb-growth-chart-legend">
+                                <span><i></i> Recorded measurements</span>
+                                <small>Illustrative sample trend · Not a diagnostic growth chart</small>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 3: MEASUREMENT HISTORY -->
+                    <section class="lb-growth-history-section">
+
+                        <div class="lb-growth-section-heading">
+                            <div>
+                                <span class="lb-growth-eyebrow">PAST MEASUREMENTS</span>
+                                <h3>Measurement History</h3>
+                                <p>Review previously recorded height and weight details.</p>
+                            </div>
+
+                            <select id="lbGrowthHistoryFilter">
+                                <option value="all">All Records</option>
+                                <option value="2026">2026</option>
+                                <option value="2025">2025</option>
+                            </select>
+                        </div>
+
+                        <div class="lb-growth-table-wrap">
+                            <table class="lb-growth-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Age</th>
+                                        <th>Height</th>
+                                        <th>Weight</th>
+                                        <th>Recorded By</th>
+                                        <th>Details</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="lbGrowthHistoryBody">
+
+                                    <tr data-year="2026">
+                                        <td>Nov 20, 2026</td>
+                                        <td>2Y 4M</td>
+                                        <td>88 cm</td>
+                                        <td>12.4 kg</td>
+                                        <td>Dr. Ananya Sharma</td>
+                                        <td><button class="lb-growth-view-btn" data-record="0">View</button></td>
+                                    </tr>
+
+                                    <tr data-year="2026">
+                                        <td>Aug 15, 2026</td>
+                                        <td>2Y 1M</td>
+                                        <td>86 cm</td>
+                                        <td>11.8 kg</td>
+                                        <td>Dr. Ananya Sharma</td>
+                                        <td><button class="lb-growth-view-btn" data-record="1">View</button></td>
+                                    </tr>
+
+                                    <tr data-year="2026">
+                                        <td>May 10, 2026</td>
+                                        <td>1Y 10M</td>
+                                        <td>84 cm</td>
+                                        <td>11.2 kg</td>
+                                        <td>Dr. Priya Nair</td>
+                                        <td><button class="lb-growth-view-btn" data-record="2">View</button></td>
+                                    </tr>
+
+                                    <tr data-year="2025">
+                                        <td>Dec 12, 2025</td>
+                                        <td>1Y 5M</td>
+                                        <td>81 cm</td>
+                                        <td>10.3 kg</td>
+                                        <td>Dr. Priya Nair</td>
+                                        <td><button class="lb-growth-view-btn" data-record="3">View</button></td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="lb-growth-history-empty" id="lbGrowthHistoryEmpty" hidden>
+                            <i class="fas fa-folder-open"></i>
+                            <p>No measurement records found for this year.</p>
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- GROWTH RECORD DETAILS MODAL -->
+                <div class="lb-growth-modal" id="lbGrowthModal">
+                    <div class="lb-growth-modal-content">
+
+                        <button class="lb-growth-modal-close" id="lbGrowthModalClose">
+                            <i class="fas fa-times"></i>
+                        </button>
+
+                        <span class="lb-growth-eyebrow">MEASUREMENT DETAILS</span>
+                        <h3>Growth Record</h3>
+
+                        <div class="lb-growth-modal-details" id="lbGrowthModalDetails"></div>
+
+                        <button class="lb-growth-modal-done" id="lbGrowthModalDone">
+                            Close
+                        </button>
+
+                    </div>
+                </div>
+
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- LOGOUT CONFIRMATION POPUP -->
+    <div class="lb-modal-overlay" id="lbLogoutModal">
+        <div class="lb-logout-modal" role="dialog" aria-modal="true" aria-labelledby="lbLogoutTitle">
+
+            <div class="lb-logout-modal-icon">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </div>
+
+            <h3 id="lbLogoutTitle">Are You Sure?</h3>
+            <p>Do you really want to log out of your parent account?</p>
+
+            <div class="lb-logout-modal-actions">
+                <button type="button" class="lb-logout-cancel" id="lbCancelLogout">
+                    No, Stay
+                </button>
+                <button type="button" class="lb-logout-confirm" id="lbConfirmLogout">
+                    Yes, Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

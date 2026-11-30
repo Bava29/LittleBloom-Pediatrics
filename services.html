@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==========================
+     LITTLEBLOOM HEADER
+=========================== -->
+
+    <header class="lb-header">
+
+        <div class="lb-header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="lb-logo">
+                <img src="images/logo.png" alt="LittleBloom Pediatrics">
+            </a>
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="lb-desktop-nav">
+
+                <ul class="lb-nav-list">
+
+                    <li class="lb-nav-item lb-home-dropdown">
+                        <a href="index.html" class="lb-nav-link">
+                            Home <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <ul class="lb-dropdown-menu">
+                            <li><a href="index.html">Home 1</a></li>
+                            <li><a href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="about.html" class="lb-nav-link">About</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="services.html" class="lb-nav-link active">Services</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="doctors.html" class="lb-nav-link">Doctors</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="vaccination-schedule.html" class="lb-nav-link">
+                            Vaccination Schedule
+                        </a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="contact.html" class="lb-nav-link">Contact</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="dashboard.html" class="lb-nav-link">Dashboard</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- DESKTOP RIGHT ACTIONS -->
+            <div class="lb-header-actions">
+
+                <!-- DARK MODE -->
+                <button class="lb-header-icon" id="lbDesktopDark" type="button" aria-label="Toggle dark mode"
+                    title="Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- RTL MODE -->
+                <button class="lb-header-icon" id="lbDesktopRtl" type="button" aria-label="Toggle RTL mode"
+                    title="RTL Mode">
+                    <i class="fa-solid fa-right-left"></i>
+                </button>
+
+                <!-- LOGIN -->
+                <a href="login.html" class="lb-login-btn">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Login</span>
+                </a>
+
+            </div>
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="lbMobileMenu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+        <!-- MOBILE MENU PANEL -->
+        <div class="lb-mobile-menu" id="lbMobileMenu">
+
+            <!-- MOBILE NAVIGATION -->
+            <nav class="lb-mobile-nav">
+
+                <ul class="lb-mobile-nav-list">
+
+                    <li class="lb-mobile-home-item">
+
+                        <button class="lb-mobile-home-toggle" id="lbHomeToggle" type="button" aria-expanded="false">
+
+                            <span>Home</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </button>
+
+                        <ul class="lb-mobile-dropdown">
+                            <li><a href="index.html">Home 1</a></li>
+                            <li><a href="home-2.html">Home 2</a></li>
+                        </ul>
+
+                    </li>
+
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="vaccination-schedule.html">Vaccination Schedule</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+
+                </ul>
+
+            </nav>
+
+            <!-- MOBILE SETTINGS -->
+            <div class="lb-mobile-settings">
+
+                <button class="lb-mobile-setting-btn" id="lbMobileDark" type="button">
+                    <i class="fa-solid fa-moon"></i>
+                    <span>Dark Mode</span>
+                </button>
+
+                <button class="lb-mobile-setting-btn" id="lbMobileRtl" type="button">
+                    <i class="fa-solid fa-right-left"></i>
+                    <span>RTL Mode</span>
+                </button>
+
+            </div>
+
+            <!-- MOBILE LOGIN -->
+            <a href="login.html" class="lb-mobile-login">
+                <i class="fa-regular fa-user"></i>
+                Login
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- ==========================================
+     SECTION 1 - COMMON PAGE HERO
+     Reuse this same hero on all inner pages.
+========================================== -->
+
+    <section class="lb-page-hero s-banner">
+
+        <div class="lb-page-hero-overlay"></div>
+
+        <div class="lb-page-hero-content">
+
+            <span class="lb-page-hero-label">
+                Care for Every Little One
+            </span>
+
+            <h1>Our Pediatric Services</h1>
+
+            <p>
+                From routine checkups to vaccinations and developmental care, we're here to support your child's healthy
+                growth at every stage.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================================
+     SECTION 2 - PEDIATRIC SERVICES
+========================================== -->
+
+    <section class="lb-services-main-section">
+
+        <div class="lb-services-main-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-services-main-heading">
+
+                <span class="lb-services-main-label">
+                    <i class="fas fa-heart"></i>
+                    What We Offer
+                </span>
+
+                <h2>
+                    Complete Care for
+                    <span>Growing Children</span>
+                </h2>
+
+                <p>
+                    From their first checkup to every growing milestone,
+                    we provide thoughtful healthcare to keep your little
+                    ones happy and healthy.
+                </p>
+
+            </div>
+
+
+            <!-- SERVICES GRID -->
+            <div class="lb-services-main-grid">
+
+
+                <!-- SERVICE 1 -->
+                <div class="lb-services-main-card">
+
+                    <div class="lb-services-main-card-top">
+                        <div class="lb-services-main-icon lb-services-icon-pink">
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+
+                        <span class="lb-services-main-number">01</span>
+                    </div>
+
+                    <h3>General Pediatric Care</h3>
+
+                    <p>
+                        Regular health checkups, diagnosis and treatment
+                        for common childhood illnesses.
+                    </p>
+
+                    <a href="contact.html" class="lb-services-main-link">
+                        Explore Service
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 2 -->
+                <div class="lb-services-main-card">
+
+                    <div class="lb-services-main-card-top">
+                        <div class="lb-services-main-icon lb-services-icon-blue">
+                            <i class="fas fa-syringe"></i>
+                        </div>
+
+                        <span class="lb-services-main-number">02</span>
+                    </div>
+
+                    <h3>Vaccination Services</h3>
+
+                    <p>
+                        Age-appropriate immunization guidance and
+                        vaccination support for children.
+                    </p>
+
+                    <a href="vaccination-schedule.html" class="lb-services-main-link">
+                        Explore Service
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 3 -->
+                <div class="lb-services-main-card">
+
+                    <div class="lb-services-main-card-top">
+                        <div class="lb-services-main-icon lb-services-icon-yellow">
+                            <i class="fas fa-child"></i>
+                        </div>
+
+                        <span class="lb-services-main-number">03</span>
+                    </div>
+
+                    <h3>Growth & Development</h3>
+
+                    <p>
+                        Monitoring height, weight and developmental
+                        milestones at every important stage.
+                    </p>
+
+                    <a href="contact.html" class="lb-services-main-link">
+                        Explore Service
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 4 -->
+                <div class="lb-services-main-card">
+
+                    <div class="lb-services-main-card-top">
+                        <div class="lb-services-main-icon lb-services-icon-green">
+                            <i class="fas fa-baby"></i>
+                        </div>
+
+                        <span class="lb-services-main-number">04</span>
+                    </div>
+
+                    <h3>Newborn Care</h3>
+
+                    <p>
+                        Essential newborn health assessments,
+                        feeding guidance and early care support.
+                    </p>
+
+                    <a href="contact.html" class="lb-services-main-link">
+                        Explore Service
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 5 -->
+                <div class="lb-services-main-card">
+
+                    <div class="lb-services-main-card-top">
+                        <div class="lb-services-main-icon lb-services-icon-purple">
+                            <i class="fas fa-apple-whole"></i>
+                        </div>
+
+                        <span class="lb-services-main-number">05</span>
+                    </div>
+
+                    <h3>Nutrition & Diet Guidance</h3>
+
+                    <p>
+                        Age-appropriate nutrition guidance to support
+                        healthy eating habits and physical growth.
+                    </p>
+
+                    <a href="contact.html" class="lb-services-main-link">
+                        Explore Service
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- SERVICE 6 -->
+                <div class="lb-services-main-card">
+
+                    <div class="lb-services-main-card-top">
+                        <div class="lb-services-main-icon lb-services-icon-orange">
+                            <i class="fas fa-comments"></i>
+                        </div>
+
+                        <span class="lb-services-main-number">06</span>
+                    </div>
+
+                    <h3>Parent Health Guidance</h3>
+
+                    <p>
+                        Helpful medical guidance and answers to parents'
+                        questions about their child's wellbeing.
+                    </p>
+
+                    <a href="contact.html" class="lb-services-main-link">
+                        Explore Service
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+     SECTION 3 - VACCINATION CARE
+========================================== -->
+
+    <section class="lb-vaccine-care-section">
+
+        <div class="lb-vaccine-care-container">
+
+            <!-- LEFT IMAGE -->
+            <div class="lb-vaccine-care-visual">
+
+                <div class="lb-vaccine-care-image">
+                    <img src="images/services-vaccination.jpg" alt="Nurse providing vaccination care for a child">
+                </div>
+
+                <div class="lb-vaccine-care-note">
+                    <div class="lb-vaccine-care-note-icon">
+                        <i class="fas fa-shield-heart"></i>
+                    </div>
+
+                    <div>
+                        <strong>Care That Protects</strong>
+                        <span>Supporting healthier childhoods</span>
+                    </div>
+                </div>
+
+                <div class="lb-vaccine-care-decoration">
+                    <i class="fas fa-plus"></i>
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CONTENT -->
+            <div class="lb-vaccine-care-content">
+
+                <span class="lb-vaccine-care-label">
+                    <i class="fas fa-syringe"></i>
+                    Vaccination Care
+                </span>
+
+                <h2>
+                    Protecting Little Ones,
+                    <span>One Vaccine at a Time</span>
+                </h2>
+
+                <p class="lb-vaccine-care-description">
+                    Vaccinations help protect children against several
+                    serious infectious diseases. Our team supports parents
+                    with age-appropriate vaccination guidance and
+                    organized immunization care.
+                </p>
+
+
+                <!-- BENEFITS -->
+                <div class="lb-vaccine-care-points">
+
+                    <div class="lb-vaccine-care-point">
+
+                        <div class="lb-vaccine-care-point-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+
+                        <div>
+                            <h4>Vaccination Schedule Guidance</h4>
+                            <p>
+                                Understand recommended vaccines and
+                                when your child may need them.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="lb-vaccine-care-point">
+
+                        <div class="lb-vaccine-care-point-icon">
+                            <i class="fas fa-user-doctor"></i>
+                        </div>
+
+                        <div>
+                            <h4>Professional Medical Support</h4>
+                            <p>
+                                Get guidance from healthcare professionals
+                                before and after vaccination.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="lb-vaccine-care-point">
+
+                        <div class="lb-vaccine-care-point-icon">
+                            <i class="fas fa-file-medical"></i>
+                        </div>
+
+                        <div>
+                            <h4>Immunization Record Tracking</h4>
+                            <p>
+                                Keep your child's vaccination history
+                                organized for future visits.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BUTTONS -->
+                <div class="lb-vaccine-care-actions">
+
+                    <a href="vaccination-schedule.html" class="lb-vaccine-care-primary">
+                        View Vaccination Schedule
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="contact.html" class="lb-vaccine-care-secondary">
+                        Talk to Our Team
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="lb-growth-track-section">
+
+        <div class="lb-growth-track-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-growth-track-heading">
+                <span class="lb-growth-track-label">
+                    <i class="fas fa-chart-line"></i>
+                    GROWING HEALTHY
+                </span>
+
+                <h2>
+                    Every Little Milestone <span>Matters</span>
+                </h2>
+
+                <p>
+                    Every child grows at their own pace. We help parents
+                    understand their child's growth and developmental
+                    progress through regular monitoring and guidance.
+                </p>
+            </div>
+
+            <!-- GROWTH JOURNEY -->
+            <div class="lb-growth-track-journey">
+
+                <div class="lb-growth-track-line"></div>
+
+                <!-- STEP 1 -->
+                <div class="lb-growth-track-step">
+                    <div class="lb-growth-track-icon lb-growth-track-pink">
+                        <i class="fas fa-baby"></i>
+                    </div>
+
+                    <div class="lb-growth-track-content">
+                        <span class="lb-growth-track-number">01</span>
+                        <h3>Early Growth Checks</h3>
+                        <p>
+                            Monitor your baby's height, weight and
+                            overall physical growth during regular visits.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="lb-growth-track-step">
+                    <div class="lb-growth-track-icon lb-growth-track-yellow">
+                        <i class="fas fa-child"></i>
+                    </div>
+
+                    <div class="lb-growth-track-content">
+                        <span class="lb-growth-track-number">02</span>
+                        <h3>Developmental Milestones</h3>
+                        <p>
+                            Discuss important milestones such as movement,
+                            communication, learning and social interaction.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="lb-growth-track-step">
+                    <div class="lb-growth-track-icon lb-growth-track-blue">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+
+                    <div class="lb-growth-track-content">
+                        <span class="lb-growth-track-number">03</span>
+                        <h3>Nutrition & Wellness</h3>
+                        <p>
+                            Get age-appropriate guidance about nutrition,
+                            healthy habits, sleep and everyday wellbeing.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="lb-growth-track-step">
+                    <div class="lb-growth-track-icon lb-growth-track-green">
+                        <i class="fas fa-file-medical-alt"></i>
+                    </div>
+
+                    <div class="lb-growth-track-content">
+                        <span class="lb-growth-track-number">04</span>
+                        <h3>Progress Review</h3>
+                        <p>
+                            Review growth records with our pediatric team
+                            and discuss any concerns or next steps.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM CTA -->
+            <div class="lb-growth-track-bottom">
+                <div class="lb-growth-track-bottom-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+
+                <div class="lb-growth-track-bottom-text">
+                    <h3>Be Part of Your Child's Growth Journey</h3>
+                    <p>
+                        Keep track of important health records and stay
+                        connected with your child's care team.
+                    </p>
+                </div>
+
+                <a href="login.html" class="lb-growth-track-btn">
+                    View Growth Records
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="lb-booking-flow-section">
+
+        <div class="lb-booking-flow-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-booking-flow-heading">
+                <span class="lb-booking-flow-label">
+                    <i class="fas fa-calendar-check"></i>
+                    SIMPLE & EASY BOOKING
+                </span>
+
+                <h2>
+                    Your Child's Care, <span>Just a Few Steps Away</span>
+                </h2>
+
+                <p>
+                    Booking your child's appointment at LittleBloom is
+                    simple. Follow these easy steps to get started.
+                </p>
+            </div>
+
+            <!-- BOOKING PROCESS -->
+            <div class="lb-booking-flow-process">
+
+                <!-- STEP 1 -->
+                <div class="lb-booking-flow-step">
+                    <div class="lb-booking-flow-number">
+                        <span>01</span>
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+
+                    <h3>Sign In</h3>
+                    <p>
+                        Log in to your parent account to access
+                        appointment booking.
+                    </p>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="lb-booking-flow-step">
+                    <div class="lb-booking-flow-number">
+                        <span>02</span>
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+
+                    <h3>Choose a Service</h3>
+                    <p>
+                        Select the pediatric service or consultation
+                        your child needs.
+                    </p>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="lb-booking-flow-step">
+                    <div class="lb-booking-flow-number">
+                        <span>03</span>
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+
+                    <h3>Select Date & Time</h3>
+                    <p>
+                        Choose an available appointment slot that
+                        suits your schedule.
+                    </p>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="lb-booking-flow-step">
+                    <div class="lb-booking-flow-number">
+                        <span>04</span>
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+
+                    <h3>Confirm Booking</h3>
+                    <p>
+                        Review your details and confirm your
+                        appointment request.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- BOOKING BANNER -->
+            <div class="lb-booking-flow-banner">
+
+                <div class="lb-booking-flow-banner-content">
+                    <span>LET'S GET STARTED</span>
+
+                    <h3>Ready to Book Your Little One's Visit?</h3>
+
+                    <p>
+                        Take the next step towards your child's
+                        healthy and happy future.
+                    </p>
+
+                    <a href="login.html" class="lb-booking-flow-btn">
+                        Book an Appointment
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="lb-booking-flow-decoration">
+                    <div class="lb-booking-flow-circle lb-booking-circle-one"></div>
+                    <div class="lb-booking-flow-circle lb-booking-circle-two"></div>
+
+                    <div class="lb-booking-flow-calendar">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Your Visit</span>
+                        <strong>Starts Here!</strong>
+                        <i class="fas fa-heart lb-booking-flow-heart"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="lb-services-faq-section">
+
+        <div class="lb-services-faq-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="lb-services-faq-left">
+
+                <span class="lb-services-faq-label">
+                    <i class="fas fa-comments"></i>
+                    HAVE QUESTIONS?
+                </span>
+
+                <h2>
+                    Everything You Need to Know About <span>LittleBloom</span>
+                </h2>
+
+                <p class="lb-services-faq-description">
+                    We understand that parents may have questions about
+                    their child's healthcare. Find helpful answers to
+                    some of the most common questions below.
+                </p>
+
+                <div class="lb-services-faq-help">
+                    <div class="lb-services-faq-help-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+
+                    <div>
+                        <h4>Still Have Questions?</h4>
+                        <p>Our friendly team is here to help you.</p>
+                    </div>
+                </div>
+
+                <a href="contact.html" class="lb-services-faq-contact-btn">
+                    Contact Our Team
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <!-- RIGHT FAQ ACCORDION -->
+            <div class="lb-services-faq-right">
+
+                <!-- FAQ 1 -->
+                <div class="lb-services-faq-item">
+                    <button class="lb-services-faq-question" type="button" aria-expanded="true">
+                        <span>What pediatric services does LittleBloom offer?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="lb-services-faq-answer">
+                        <p>
+                            We offer general pediatric consultations,
+                            vaccination guidance, growth monitoring,
+                            newborn care and age-appropriate nutrition guidance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="lb-services-faq-item">
+                    <button class="lb-services-faq-question" type="button" aria-expanded="false">
+                        <span>How can I book an appointment?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="lb-services-faq-answer">
+                        <p>
+                            Parents can sign in to their account, select
+                            the required service, choose an available date
+                            and time, and submit an appointment request.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="lb-services-faq-item">
+                    <button class="lb-services-faq-question" type="button" aria-expanded="false">
+                        <span>Does LittleBloom provide vaccination services?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="lb-services-faq-answer">
+                        <p>
+                            We provide vaccination guidance and immunization
+                            support. Please contact our team to confirm
+                            vaccine availability and appointment details.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="lb-services-faq-item">
+                    <button class="lb-services-faq-question" type="button" aria-expanded="false">
+                        <span>Can I track my child's growth records?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="lb-services-faq-answer">
+                        <p>
+                            Parents can use the dashboard to view available
+                            growth records and follow their child's
+                            health progress.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="lb-services-faq-item">
+                    <button class="lb-services-faq-question" type="button" aria-expanded="false">
+                        <span>What should I bring for my child's visit?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="lb-services-faq-answer">
+                        <p>
+                            Bring your child's previous medical records,
+                            vaccination card, current medication details
+                            and any relevant reports if available.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="lb-services-faq-item">
+                    <button class="lb-services-faq-question" type="button" aria-expanded="false">
+                        <span>Can I reschedule an appointment?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+
+                    <div class="lb-services-faq-answer">
+                        <p>
+                            Please contact our team or check your parent
+                            dashboard for available appointment management
+                            options and rescheduling support.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="lb-services-final-section">
+
+        <div class="lb-services-final-overlay"></div>
+
+        <div class="lb-services-final-container">
+
+            <div class="lb-services-final-content">
+
+                <span class="lb-services-final-label">
+                    <i class="fas fa-heart"></i>
+                    LITTLE BLOOM, BIGGER FUTURES
+                </span>
+
+                <h2>
+                    Every Little Smile Deserves
+                    <span>the Best Care</span>
+                </h2>
+
+                <p>
+                    Give your child the care, attention and support they
+                    deserve. Our team is here to make every step of their
+                    health journey a little brighter.
+                </p>
+
+                <div class="lb-services-final-actions">
+
+                    <a href="login.html" class="lb-services-final-primary-btn">
+                        Book an Appointment
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="contact.html" class="lb-services-final-secondary-btn">
+                        <i class="fas fa-phone"></i>
+                        Talk to Our Team
+                    </a>
+
+                </div>
+
+                <div class="lb-services-final-note">
+                    <i class="fas fa-check-circle"></i>
+                    Caring for little ones, every step of the way
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+     LITTLEBLOOM FOOTER
+===================================== -->
+
+    <footer class="lb-footer">
+
+        <div class="lb-footer-main">
+
+            <div class="container lb-footer-container">
+
+                <div class="row gy-5">
+
+                    <!-- COLUMN 1 - ABOUT -->
+                    <div class="col-lg-4 col-md-6">
+
+                        <div class="lb-footer-about">
+
+                            <a href="index.html" class="lb-footer-logo">
+                                <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                            </a>
+
+                            <p>
+                                At LittleBloom Pediatrics, we believe every child
+                                deserves gentle care, a healthy beginning and a
+                                happy childhood. We're here to support your
+                                little one's growth at every step.
+                            </p>
+
+                            <div class="lb-footer-social">
+
+                                <a href="#" aria-label="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+
+                                <a href="#" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+
+                                <a href="#" aria-label="YouTube">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+
+                                <a href="#" aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 2 - QUICK LINKS -->
+                    <div class="col-lg-2 col-md-6">
+
+                        <div class="lb-footer-links">
+
+                            <h4>Quick Links</h4>
+
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="services.html">Our Services</a></li>
+                                <li><a href="doctors.html">Our Doctors</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 3 - SERVICES -->
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="lb-footer-links">
+
+                            <h4>Our Services</h4>
+
+                            <ul>
+                                <li>
+                                    <a href="services.html">
+                                        Pediatric Checkups
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Childhood Vaccinations
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Newborn Care
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Growth Monitoring
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="vaccination-schedule.html">
+                                        Vaccination Schedule
+                                    </a>
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 4 - CONTACT -->
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="lb-footer-contact">
+
+                            <h4>Get In Touch</h4>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <p>
+                                    Your Clinic Address,<br>
+                                    Coimbatore, Tamil Nadu
+                                </p>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+
+                                <a href="tel:+919876543210">
+                                    +91 98765 43210
+                                </a>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+
+                                <a href="mailto:info@littlebloom.com">
+                                    info@littlebloom.com
+                                </a>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+
+                                <p>
+                                    Mon - Sat: 9:00 AM - 7:00 PM
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="lb-footer-bottom">
+
+            <div class="container lb-footer-container">
+
+                <div class="lb-footer-bottom-inner">
+
+                    <p>
+                        © 2026 <strong>LittleBloom Pediatrics.</strong>
+                        All Rights Reserved.
+                    </p>
+
+                    <div class="lb-footer-bottom-links">
+
+                        <a href="privacy-policy.html">Privacy Policy</a>
+
+                        <span></span>
+
+                        <a href="terms.html">Terms & Conditions</a>
+
+                    </div>
+
+                    <p class="lb-footer-credit">
+                        Made with <i class="fa-solid fa-heart"></i> for little ones.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

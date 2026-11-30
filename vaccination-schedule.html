@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==========================
+     LITTLEBLOOM HEADER
+=========================== -->
+
+    <header class="lb-header">
+
+        <div class="lb-header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="lb-logo">
+                <img src="images/logo.png" alt="LittleBloom Pediatrics">
+            </a>
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="lb-desktop-nav">
+
+                <ul class="lb-nav-list">
+
+                    <li class="lb-nav-item lb-home-dropdown">
+                        <a href="index.html" class="lb-nav-link">
+                            Home <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <ul class="lb-dropdown-menu">
+                            <li><a href="index.html">Home 1</a></li>
+                            <li><a href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="about.html" class="lb-nav-link">About</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="services.html" class="lb-nav-link">Services</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="doctors.html" class="lb-nav-link">Doctors</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="vaccination-schedule.html" class="lb-nav-link active">
+                            Vaccination Schedule
+                        </a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="contact.html" class="lb-nav-link">Contact</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="dashboard.html" class="lb-nav-link">Dashboard</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- DESKTOP RIGHT ACTIONS -->
+            <div class="lb-header-actions">
+
+                <!-- DARK MODE -->
+                <button class="lb-header-icon" id="lbDesktopDark" type="button" aria-label="Toggle dark mode"
+                    title="Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- RTL MODE -->
+                <button class="lb-header-icon" id="lbDesktopRtl" type="button" aria-label="Toggle RTL mode"
+                    title="RTL Mode">
+                    <i class="fa-solid fa-right-left"></i>
+                </button>
+
+                <!-- LOGIN -->
+                <a href="login.html" class="lb-login-btn">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Login</span>
+                </a>
+
+            </div>
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="lbMobileMenu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+        <!-- MOBILE MENU PANEL -->
+        <div class="lb-mobile-menu" id="lbMobileMenu">
+
+            <!-- MOBILE NAVIGATION -->
+            <nav class="lb-mobile-nav">
+
+                <ul class="lb-mobile-nav-list">
+
+                    <li class="lb-mobile-home-item">
+
+                        <button class="lb-mobile-home-toggle" id="lbHomeToggle" type="button" aria-expanded="false">
+
+                            <span>Home</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </button>
+
+                        <ul class="lb-mobile-dropdown">
+                            <li><a href="index.html">Home 1</a></li>
+                            <li><a href="home-2.html">Home 2</a></li>
+                        </ul>
+
+                    </li>
+
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="vaccination-schedule.html">Vaccination Schedule</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+
+                </ul>
+
+            </nav>
+
+            <!-- MOBILE SETTINGS -->
+            <div class="lb-mobile-settings">
+
+                <button class="lb-mobile-setting-btn" id="lbMobileDark" type="button">
+                    <i class="fa-solid fa-moon"></i>
+                    <span>Dark Mode</span>
+                </button>
+
+                <button class="lb-mobile-setting-btn" id="lbMobileRtl" type="button">
+                    <i class="fa-solid fa-right-left"></i>
+                    <span>RTL Mode</span>
+                </button>
+
+            </div>
+
+            <!-- MOBILE LOGIN -->
+            <a href="login.html" class="lb-mobile-login">
+                <i class="fa-regular fa-user"></i>
+                Login
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- ==========================================
+     SECTION 1 - COMMON PAGE HERO
+     Reuse this same hero on all inner pages.
+========================================== -->
+
+    <section class="lb-page-hero s-banner">
+
+        <div class="lb-page-hero-overlay"></div>
+
+        <div class="lb-page-hero-content">
+
+            <span class="lb-page-hero-label">
+                Protecting Little Futures
+            </span>
+
+            <h1>Your Child's Vaccination Journey</h1>
+
+            <p>
+                Stay on track with your child's vaccinations. Explore our age-wise guide and give your little one the
+                protection they need at every stage of growth.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="lb-vax-guide-section">
+        <div class="lb-vax-guide-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-vax-guide-heading">
+                <span class="lb-vax-guide-label">
+                    <i class="fas fa-calendar-check"></i>
+                    YOUR CHILD'S VACCINATION GUIDE
+                </span>
+
+                <h2>Vaccination Schedule <span>By Age</span></h2>
+
+                <p>
+                    Every stage of childhood needs special protection.
+                    Select your child's age to explore the vaccines
+                    listed in India's National Immunization Schedule.
+                </p>
+            </div>
+
+            <!-- AGE SELECTOR -->
+            <div class="lb-vax-age-selector">
+                <span class="lb-vax-selector-title">SELECT YOUR CHILD'S AGE</span>
+
+                <div class="lb-vax-age-buttons">
+                    <button class="lb-vax-age-btn active" data-age="birth">At Birth</button>
+                    <button class="lb-vax-age-btn" data-age="6weeks">6 Weeks</button>
+                    <button class="lb-vax-age-btn" data-age="10weeks">10 Weeks</button>
+                    <button class="lb-vax-age-btn" data-age="14weeks">14 Weeks</button>
+                    <button class="lb-vax-age-btn" data-age="9months">9–12 Months</button>
+                    <button class="lb-vax-age-btn" data-age="16months">16–24 Months</button>
+                    <button class="lb-vax-age-btn" data-age="5years">5–6 Years</button>
+                    <button class="lb-vax-age-btn" data-age="10years">10 Years</button>
+                    <button class="lb-vax-age-btn" data-age="16years">16 Years</button>
+                </div>
+            </div>
+
+            <!-- SELECTED AGE DETAILS -->
+            <div class="lb-vax-details-panel">
+
+                <div class="lb-vax-details-top">
+                    <div>
+                        <span class="lb-vax-details-eyebrow">VACCINATION MILESTONE</span>
+                        <h3 id="lbVaxAgeTitle">At Birth</h3>
+                        <p id="lbVaxAgeDescription">
+                            Important birth doses help protect your newborn
+                            from serious infectious diseases.
+                        </p>
+                    </div>
+
+                    <div class="lb-vax-age-illustration">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                </div>
+
+                <div class="lb-vax-list-heading">
+                    <h4>Vaccines to be given</h4>
+                    <span id="lbVaxCount">3 vaccines</span>
+                </div>
+
+                <div class="lb-vax-vaccine-list" id="lbVaxVaccineList">
+
+                    <div class="lb-vax-vaccine-item">
+                        <span class="lb-vax-vaccine-icon">
+                            <i class="fas fa-shield-virus"></i>
+                        </span>
+                        <div>
+                            <h5>BCG</h5>
+                            <p>Helps protect against severe forms of childhood tuberculosis.</p>
+                        </div>
+                    </div>
+
+                    <div class="lb-vax-vaccine-item">
+                        <span class="lb-vax-vaccine-icon">
+                            <i class="fas fa-tint"></i>
+                        </span>
+                        <div>
+                            <h5>Hepatitis B – Birth Dose</h5>
+                            <p>Protects against hepatitis B infection.</p>
+                        </div>
+                    </div>
+
+                    <div class="lb-vax-vaccine-item">
+                        <span class="lb-vax-vaccine-icon">
+                            <i class="fas fa-syringe"></i>
+                        </span>
+                        <div>
+                            <h5>OPV – 0 Dose</h5>
+                            <p>Provides an early dose of protection against polio.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="lb-vax-important-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p>
+                        This guide shows the Government of India's Universal
+                        Immunization Programme schedule. Your child's doctor
+                        should confirm the exact doses and timing.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM REMINDER -->
+            <div class="lb-vax-guide-reminder">
+                <div class="lb-vax-reminder-icon">
+                    <i class="fas fa-notes-medical"></i>
+                </div>
+
+                <div class="lb-vax-reminder-content">
+                    <h4>Keep Your Little One's Vaccinations on Track</h4>
+                    <p>
+                        Maintain your child's vaccination records and consult
+                        your pediatrician about upcoming doses or missed vaccines.
+                    </p>
+                </div>
+
+                <a href="login.html" class="lb-vax-reminder-btn">
+                    View My Records
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="lb-vax-info-section">
+        <div class="lb-vax-info-container">
+
+            <!-- HEADING -->
+            <div class="lb-vax-info-heading">
+                <span class="lb-vax-info-label">
+                    <i class="fas fa-shield-alt"></i>
+                    UNDERSTANDING VACCINES
+                </span>
+
+                <h2>Know What Protects <span>Your Little One</span></h2>
+
+                <p>
+                    Every vaccine has an important role in protecting your child.
+                    Explore the different vaccines and understand what they help prevent.
+                </p>
+            </div>
+
+            <!-- MAIN CONTENT -->
+            <div class="lb-vax-info-layout">
+
+                <!-- LEFT CATEGORY SELECTOR -->
+                <div class="lb-vax-info-sidebar">
+
+                    <span class="lb-vax-info-sidebar-title">EXPLORE VACCINES</span>
+
+                    <button class="lb-vax-info-tab active" data-vaccine="birth">
+                        <i class="fas fa-baby"></i>
+                        <span>Birth Protection</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <button class="lb-vax-info-tab" data-vaccine="combo">
+                        <i class="fas fa-shield-virus"></i>
+                        <span>Combination Vaccine</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <button class="lb-vax-info-tab" data-vaccine="polio">
+                        <i class="fas fa-hand-holding-medical"></i>
+                        <span>Polio Protection</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <button class="lb-vax-info-tab" data-vaccine="rotavirus">
+                        <i class="fas fa-tint"></i>
+                        <span>Rotavirus Vaccine</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <button class="lb-vax-info-tab" data-vaccine="other">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Other Key Vaccines</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+                <!-- RIGHT INFORMATION PANEL -->
+                <div class="lb-vax-info-content" id="lbVaxInfoContent">
+
+                    <div class="lb-vax-info-content-top">
+                        <div>
+                            <span class="lb-vax-info-category">NEWBORN IMMUNIZATION</span>
+                            <h3 id="lbVaxInfoTitle">Protection Begins at Birth</h3>
+                        </div>
+
+                        <div class="lb-vax-info-main-icon" id="lbVaxInfoIcon">
+                            <i class="fas fa-baby"></i>
+                        </div>
+                    </div>
+
+                    <p class="lb-vax-info-intro" id="lbVaxInfoIntro">
+                        Some important vaccines are recommended soon after
+                        birth to help protect newborn babies from serious infections.
+                    </p>
+
+                    <div class="lb-vax-info-vaccines" id="lbVaxInfoVaccines">
+
+                        <div class="lb-vax-info-vaccine">
+                            <div class="lb-vax-info-vaccine-icon">
+                                <i class="fas fa-shield-virus"></i>
+                            </div>
+                            <div>
+                                <h4>BCG Vaccine</h4>
+                                <p>Helps protect against severe forms of childhood tuberculosis.</p>
+                            </div>
+                        </div>
+
+                        <div class="lb-vax-info-vaccine">
+                            <div class="lb-vax-info-vaccine-icon">
+                                <i class="fas fa-syringe"></i>
+                            </div>
+                            <div>
+                                <h4>Hepatitis B Birth Dose</h4>
+                                <p>Helps prevent hepatitis B infection, which affects the liver.</p>
+                            </div>
+                        </div>
+
+                        <div class="lb-vax-info-vaccine">
+                            <div class="lb-vax-info-vaccine-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div>
+                                <h4>OPV – Zero Dose</h4>
+                                <p>An early oral dose that helps protect against polio.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="lb-vax-info-bottom-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p id="lbVaxInfoNote">
+                            Follow the recommended timing and consult your
+                            pediatrician for your baby's vaccination plan.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BOTTOM MESSAGE -->
+            <div class="lb-vax-info-footer">
+                <div class="lb-vax-info-footer-icon">
+                    <i class="fas fa-user-md"></i>
+                </div>
+
+                <div>
+                    <h3>Have Questions About a Vaccine?</h3>
+                    <p>
+                        Our pediatric team can help you understand your child's
+                        vaccination needs and schedule.
+                    </p>
+                </div>
+
+                <a href="contact.html" class="lb-vax-info-contact-btn">
+                    Talk to Our Team
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="lb-vax-reminder-section">
+
+        <div class="lb-vax-reminder-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="lb-vax-reminder-content">
+
+                <span class="lb-vax-reminder-label">
+                    <i class="fas fa-bell"></i>
+                    NEVER MISS A VACCINE
+                </span>
+
+                <h2>
+                    A Little Reminder for
+                    <span>Big Protection</span>
+                </h2>
+
+                <p>
+                    Keep your child's vaccination journey on track.
+                    Add the next vaccine date and get a clear reminder
+                    preview to help you stay prepared.
+                </p>
+
+                <div class="lb-vax-reminder-points">
+
+                    <div class="lb-vax-reminder-point">
+                        <div class="lb-vax-reminder-point-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div>
+                            <h4>Plan Ahead</h4>
+                            <p>Keep upcoming vaccination dates organised.</p>
+                        </div>
+                    </div>
+
+                    <div class="lb-vax-reminder-point">
+                        <div class="lb-vax-reminder-point-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div>
+                            <h4>Stay Prepared</h4>
+                            <p>Know which vaccine is coming up next.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT REMINDER CARD -->
+            <div class="lb-vax-reminder-card">
+
+                <div class="lb-vax-reminder-card-header">
+                    <div>
+                        <span>YOUR REMINDER PLANNER</span>
+                        <h3>Upcoming Vaccination</h3>
+                    </div>
+
+                    <div class="lb-vax-reminder-header-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                </div>
+
+
+                <!-- VACCINE SELECT -->
+                <div class="lb-vax-reminder-field">
+
+                    <label for="lbVaxReminderName">
+                        Vaccine Name
+                    </label>
+
+                    <select id="lbVaxReminderName">
+                        <option value="">Select a vaccine</option>
+                        <option value="BCG">BCG</option>
+                        <option value="Hepatitis B">Hepatitis B</option>
+                        <option value="OPV">OPV</option>
+                        <option value="Pentavalent">Pentavalent</option>
+                        <option value="Rotavirus">Rotavirus Vaccine</option>
+                        <option value="IPV">IPV</option>
+                        <option value="PCV">PCV</option>
+                        <option value="MR">MR Vaccine</option>
+                        <option value="DPT Booster">DPT Booster</option>
+                        <option value="Td">Td Vaccine</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                </div>
+
+
+                <!-- DATE SELECT -->
+                <div class="lb-vax-reminder-field">
+
+                    <label for="lbVaxReminderDate">
+                        Vaccination Due Date
+                    </label>
+
+                    <input type="date" id="lbVaxReminderDate">
+
+                </div>
+
+
+                <!-- REMINDER BUTTON -->
+                <button type="button" class="lb-vax-reminder-button" id="lbVaxReminderButton">
+
+                    <i class="fas fa-calendar-plus"></i>
+                    Create Reminder Preview
+
+                </button>
+
+
+                <!-- RESULT -->
+                <div class="lb-vax-reminder-result" id="lbVaxReminderResult" aria-live="polite">
+
+                    <div class="lb-vax-reminder-result-icon">
+                        <i class="fas fa-calendar-day"></i>
+                    </div>
+
+                    <div>
+                        <span>YOUR REMINDER PREVIEW</span>
+                        <h4 id="lbVaxReminderResultTitle">
+                            Your reminder will appear here
+                        </h4>
+                        <p id="lbVaxReminderResultText">
+                            Select a vaccine and due date to get started.
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="lb-vax-reminder-note">
+                    <i class="fas fa-info-circle"></i>
+                    <span>This is a planning preview, not an automatic notification.</span>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lb-vax-care-section">
+
+        <div class="lb-vax-care-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-vax-care-heading">
+
+                <span class="lb-vax-care-label">
+                    <i class="fas fa-heart"></i>
+                    GENTLE CARE GUIDE
+                </span>
+
+                <h2>
+                    Caring for Your Little One
+                    <span>Every Step of the Way</span>
+                </h2>
+
+                <p>
+                    A little preparation and gentle care can make your
+                    child's vaccination experience more comfortable.
+                </p>
+
+            </div>
+
+
+            <!-- CARE CONTENT -->
+            <div class="lb-vax-care-layout">
+
+                <!-- LEFT VISUAL CARD -->
+                <div class="lb-vax-care-visual">
+
+                    <img src="images/vaccination-care.jpg" alt="Parent comforting a child during vaccination care">
+
+                    <div class="lb-vax-care-visual-overlay"></div>
+
+                    <div class="lb-vax-care-visual-content">
+
+                        <div class="lb-vax-care-visual-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+
+                        <h3>
+                            Comfort, Care & Protection
+                        </h3>
+
+                        <p>
+                            Your gentle support makes every little
+                            healthcare moment easier.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT INFORMATION -->
+                <div class="lb-vax-care-details">
+
+                    <!-- TABS -->
+                    <div class="lb-vax-care-tabs">
+
+                        <button class="lb-vax-care-tab active" type="button" data-care="before">
+
+                            <i class="fas fa-calendar-check"></i>
+                            Before Vaccination
+
+                        </button>
+
+                        <button class="lb-vax-care-tab" type="button" data-care="after">
+
+                            <i class="fas fa-heart"></i>
+                            After Vaccination
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- BEFORE CONTENT -->
+                    <div class="lb-vax-care-panel active" id="lbVaxCareBefore">
+
+                        <div class="lb-vax-care-panel-heading">
+
+                            <span>01 / GET PREPARED</span>
+
+                            <h3>Before Your Child's Vaccination</h3>
+
+                            <p>
+                                A few simple steps can help you prepare
+                                for a smooth and comfortable visit.
+                            </p>
+
+                        </div>
+
+
+                        <div class="lb-vax-care-list">
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon blue">
+                                    <i class="fas fa-file-medical"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Carry Vaccination Records</h4>
+                                    <p>
+                                        Bring your child's previous
+                                        vaccination records and health details.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon pink">
+                                    <i class="fas fa-user-doctor"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Inform Your Doctor</h4>
+                                    <p>
+                                        Share any allergies, current illness
+                                        or previous vaccine reactions.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon yellow">
+                                    <i class="fas fa-baby"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Keep Your Child Comfortable</h4>
+                                    <p>
+                                        Dress your child in comfortable
+                                        clothing that allows easy access
+                                        to the injection area.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon green">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Ask Your Questions</h4>
+                                    <p>
+                                        Discuss any concerns or doubts
+                                        with your pediatrician before vaccination.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- AFTER CONTENT -->
+                    <div class="lb-vax-care-panel" id="lbVaxCareAfter">
+
+                        <div class="lb-vax-care-panel-heading">
+
+                            <span>02 / GENTLE AFTERCARE</span>
+
+                            <h3>After Your Child's Vaccination</h3>
+
+                            <p>
+                                Follow your healthcare professional's
+                                advice and observe your child after vaccination.
+                            </p>
+
+                        </div>
+
+
+                        <div class="lb-vax-care-list">
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon blue">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Offer Comfort & Reassurance</h4>
+                                    <p>
+                                        Hold, cuddle and comfort your child
+                                        if they feel upset after vaccination.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon pink">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Observe Your Child</h4>
+                                    <p>
+                                        Watch for expected reactions and
+                                        follow the observation advice
+                                        given by your healthcare provider.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon yellow">
+                                    <i class="fas fa-glass-water"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Continue Normal Feeding</h4>
+                                    <p>
+                                        Continue breastfeeding or regular
+                                        feeds as appropriate for your child.
+                                    </p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="lb-vax-care-item">
+
+                                <div class="lb-vax-care-item-icon green">
+                                    <i class="fas fa-stethoscope"></i>
+                                </div>
+
+                                <div>
+                                    <h4>Follow Medical Advice</h4>
+                                    <p>
+                                        Contact your healthcare provider
+                                        if you are concerned about any reaction.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- IMPORTANT NOTE -->
+                    <div class="lb-vax-care-note">
+
+                        <i class="fas fa-circle-info"></i>
+
+                        <p>
+                            Seek urgent medical attention for breathing
+                            difficulty, facial or throat swelling,
+                            collapse or other signs of a severe reaction.
+                            Follow your pediatrician's advice for all
+                            post-vaccination concerns.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lb-vax-faq-section">
+
+        <div class="lb-vax-faq-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-vax-faq-heading">
+
+                <span class="lb-vax-faq-label">
+                    <i class="fas fa-circle-question"></i>
+                    HAVE QUESTIONS?
+                </span>
+
+                <h2>
+                    Everything You Need to Know
+                    <span>About Vaccination</span>
+                </h2>
+
+                <p>
+                    Find answers to common questions and feel more
+                    confident about your child's vaccination journey.
+                </p>
+
+            </div>
+
+
+            <!-- FAQ LAYOUT -->
+            <div class="lb-vax-faq-layout">
+
+                <!-- LEFT INFO -->
+                <div class="lb-vax-faq-intro">
+
+                    <div class="lb-vax-faq-intro-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+
+                    <h3>We're Here to Help You</h3>
+
+                    <p>
+                        Every parent has questions about their child's
+                        health. Our team is happy to guide you through
+                        vaccination appointments and related queries.
+                    </p>
+
+                    <div class="lb-vax-faq-contact">
+
+                        <div class="lb-vax-faq-contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <span>NEED PERSONAL GUIDANCE?</span>
+                            <h4>Talk to Our Team</h4>
+                        </div>
+
+                    </div>
+
+                    <a href="contact.html" class="lb-vax-faq-contact-btn">
+                        Contact Us
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- FAQ ACCORDION -->
+                <div class="lb-vax-faq-accordion">
+
+                    <!-- FAQ 1 -->
+                    <div class="lb-vax-faq-item">
+
+                        <button class="lb-vax-faq-question" type="button" aria-expanded="true">
+
+                            <span>Why is vaccination important for my child?</span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="lb-vax-faq-answer">
+                            <div>
+                                <p>
+                                    Vaccines help protect children from
+                                    certain serious infectious diseases.
+                                    Follow the recommended vaccination
+                                    schedule and your pediatrician's advice.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 2 -->
+                    <div class="lb-vax-faq-item">
+
+                        <button class="lb-vax-faq-question" type="button" aria-expanded="false">
+
+                            <span>How do I know which vaccine is due next?</span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="lb-vax-faq-answer">
+                            <div>
+                                <p>
+                                    Check your child's vaccination record
+                                    and age-wise schedule. Your pediatrician
+                                    can confirm the next due vaccine based
+                                    on previous doses and individual needs.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 3 -->
+                    <div class="lb-vax-faq-item">
+
+                        <button class="lb-vax-faq-question" type="button" aria-expanded="false">
+
+                            <span>What should I bring to a vaccination appointment?</span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="lb-vax-faq-answer">
+                            <div>
+                                <p>
+                                    Bring your child's vaccination card,
+                                    previous medical records if available,
+                                    and any relevant health information
+                                    requested by your clinic.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 4 -->
+                    <div class="lb-vax-faq-item">
+
+                        <button class="lb-vax-faq-question" type="button" aria-expanded="false">
+
+                            <span>Can my child receive vaccination if unwell?</span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="lb-vax-faq-answer">
+                            <div>
+                                <p>
+                                    It depends on your child's symptoms
+                                    and condition. Inform the pediatrician
+                                    about any illness before vaccination.
+                                    The doctor will advise whether to
+                                    proceed or reschedule.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 5 -->
+                    <div class="lb-vax-faq-item">
+
+                        <button class="lb-vax-faq-question" type="button" aria-expanded="false">
+
+                            <span>What if my child misses a scheduled vaccine?</span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="lb-vax-faq-answer">
+                            <div>
+                                <p>
+                                    Contact your pediatrician to review
+                                    the missed dose and plan the appropriate
+                                    catch-up schedule. Do not restart or
+                                    change the schedule without medical advice.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FAQ 6 -->
+                    <div class="lb-vax-faq-item">
+
+                        <button class="lb-vax-faq-question" type="button" aria-expanded="false">
+
+                            <span>How can I book a vaccination appointment?</span>
+
+                            <i class="fas fa-plus"></i>
+
+                        </button>
+
+                        <div class="lb-vax-faq-answer">
+                            <div>
+                                <p>
+                                    Sign in to your parent account, choose
+                                    the required service, select an available
+                                    date and time, and confirm your booking.
+                                    You can also contact our clinic team
+                                    for assistance.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FINAL CTA -->
+            <div class="lb-vax-faq-cta">
+
+                <div class="lb-vax-faq-cta-decoration">
+                    <i class="fas fa-heart"></i>
+                </div>
+
+                <div class="lb-vax-faq-cta-content">
+
+                    <span>YOUR CHILD'S HEALTH COMES FIRST</span>
+
+                    <h2>
+                        Ready to Plan Your Child's
+                        Next Vaccination?
+                    </h2>
+
+                    <p>
+                        Stay on track with timely vaccinations.
+                        Book an appointment with our caring pediatric team.
+                    </p>
+
+                    <div class="lb-vax-faq-cta-buttons">
+
+                        <a href="login.html" class="lb-vax-faq-primary-btn">
+                            <i class="fas fa-calendar-check"></i>
+                            Book an Appointment
+                        </a>
+
+                        <a href="contact.html" class="lb-vax-faq-secondary-btn">
+                            Contact Our Team
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="lb-vax-faq-cta-icon">
+                    <i class="fas fa-shield-heart"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================
+     LITTLEBLOOM FOOTER
+===================================== -->
+
+    <footer class="lb-footer">
+
+        <div class="lb-footer-main">
+
+            <div class="container lb-footer-container">
+
+                <div class="row gy-5">
+
+                    <!-- COLUMN 1 - ABOUT -->
+                    <div class="col-lg-4 col-md-6">
+
+                        <div class="lb-footer-about">
+
+                            <a href="index.html" class="lb-footer-logo">
+                                <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                            </a>
+
+                            <p>
+                                At LittleBloom Pediatrics, we believe every child
+                                deserves gentle care, a healthy beginning and a
+                                happy childhood. We're here to support your
+                                little one's growth at every step.
+                            </p>
+
+                            <div class="lb-footer-social">
+
+                                <a href="#" aria-label="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+
+                                <a href="#" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+
+                                <a href="#" aria-label="YouTube">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+
+                                <a href="#" aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 2 - QUICK LINKS -->
+                    <div class="col-lg-2 col-md-6">
+
+                        <div class="lb-footer-links">
+
+                            <h4>Quick Links</h4>
+
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="services.html">Our Services</a></li>
+                                <li><a href="doctors.html">Our Doctors</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 3 - SERVICES -->
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="lb-footer-links">
+
+                            <h4>Our Services</h4>
+
+                            <ul>
+                                <li>
+                                    <a href="services.html">
+                                        Pediatric Checkups
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Childhood Vaccinations
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Newborn Care
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Growth Monitoring
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="vaccination-schedule.html">
+                                        Vaccination Schedule
+                                    </a>
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 4 - CONTACT -->
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="lb-footer-contact">
+
+                            <h4>Get In Touch</h4>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <p>
+                                    Your Clinic Address,<br>
+                                    Coimbatore, Tamil Nadu
+                                </p>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+
+                                <a href="tel:+919876543210">
+                                    +91 98765 43210
+                                </a>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+
+                                <a href="mailto:info@littlebloom.com">
+                                    info@littlebloom.com
+                                </a>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+
+                                <p>
+                                    Mon - Sat: 9:00 AM - 7:00 PM
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="lb-footer-bottom">
+
+            <div class="container lb-footer-container">
+
+                <div class="lb-footer-bottom-inner">
+
+                    <p>
+                        © 2026 <strong>LittleBloom Pediatrics.</strong>
+                        All Rights Reserved.
+                    </p>
+
+                    <div class="lb-footer-bottom-links">
+
+                        <a href="privacy-policy.html">Privacy Policy</a>
+
+                        <span></span>
+
+                        <a href="terms.html">Terms & Conditions</a>
+
+                    </div>
+
+                    <p class="lb-footer-credit">
+                        Made with <i class="fa-solid fa-heart"></i> for little ones.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

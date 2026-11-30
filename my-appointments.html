@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+
+    <div class="lb-dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="lb-sidebar" id="lbSidebar">
+
+            <div class="lb-sidebar-logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                </a>
+            </div>
+
+            <div class="lb-sidebar-menu-area">
+
+                <nav class="lb-sidebar-nav">
+                    <a href="dashboard.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-pie-chart"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+
+                    <a href="my-appointments.html" class="lb-sidebar-link active">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>My Appointments</span>
+                    </a>
+
+                    <a href="vaccination-tracker.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-syringe"></i>
+                        <span>Vaccination Schedule</span>
+                    </a>
+
+                    <a href="growth-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Growth Records</span>
+                    </a>
+
+                    <a href="health-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-file-medical"></i>
+                        <span>Health Records</span>
+                    </a>
+
+                    <a href="payments.html" class="lb-sidebar-link">
+                        <i class="fa-regular fa-credit-card"></i>
+                        <span>Payments</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="lb-sidebar-bottom">
+
+                <button class="lb-logout-btn" id="lbLogoutBtn" type="button">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- SIDEBAR OVERLAY -->
+        <div class="lb-sidebar-overlay" id="lbSidebarOverlay"></div>
+
+        <!-- MAIN AREA -->
+        <main class="lb-dashboard-main">
+
+            <!-- FIXED HEADER -->
+            <header class="lb-dashboard-header">
+
+                <div class="lb-header-left">
+                    <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Toggle sidebar"
+                        aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div class="lb-header-heading">
+                        <h1>My Appointments</h1>
+                    </div>
+                </div>
+
+                <div class="lb-header-right">
+
+                    <button class="lb-header-icon-btn lb-notification-btn" type="button" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="lb-notification-count">3</span>
+                    </button>
+
+
+                    <button class="lb-header-icon-btn" id="lbThemeToggle" type="button" aria-label="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <button class="lb-header-icon-btn" id="lbRtlToggle" type="button" aria-label="Toggle RTL direction">
+                        <i class="fa-solid fa-right-left"></i>
+                    </button>
+
+                    <div class="lb-parent-profile">
+                        <img src="images/parent-profile.jpg" alt="Parent profile">
+                        <div class="lb-parent-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Parent Account</span>
+                        </div>
+                    </div>
+
+                </div>
+            </header>
+
+            <!-- MY APPOINTMENTS CONTENT -->
+            <section class="lb-dashboard-content">
+
+                <div class="lb-appt-page">
+
+                    <!-- SECTION 1: APPOINTMENT SUMMARY -->
+                    <section class="lb-appt-summary-section">
+
+                        <div class="lb-appt-welcome">
+                            <div>
+                                <span class="lb-appt-eyebrow">YOUR CHILD'S CARE JOURNEY</span>
+                                <h2>My Appointments</h2>
+                                <p>Manage your child's visits, stay updated and plan the next step in their care.</p>
+                            </div>
+
+                            <a href="book-appointment.html" class="lb-appt-book-btn">
+                                <i class="fa-solid fa-plus"></i> Book New Appointment
+                            </a>
+                        </div>
+
+                        <div class="lb-appt-child-bar">
+                            <div class="lb-appt-child-left">
+                                <div class="lb-appt-child-icon">
+                                    <i class="fa-solid fa-child-reaching"></i>
+                                </div>
+                                <div>
+                                    <span>APPOINTMENTS FOR</span>
+                                    <h4 id="lbApptChildName">Aarav Sharma</h4>
+                                </div>
+                            </div>
+
+                            <select id="lbApptChildSelect" aria-label="Select child">
+                                <option value="aarav">Aarav Sharma</option>
+                                <option value="diya">Diya Sharma</option>
+                            </select>
+                        </div>
+
+                        <div class="lb-appt-stats-grid">
+
+                            <div class="lb-appt-stat-card">
+                                <div class="lb-appt-stat-icon upcoming">
+                                    <i class="fa-regular fa-calendar-check"></i>
+                                </div>
+                                <div>
+                                    <span>Upcoming</span>
+                                    <h3 id="lbApptUpcomingCount">02</h3>
+                                    <small>Scheduled visits</small>
+                                </div>
+                            </div>
+
+                            <div class="lb-appt-stat-card">
+                                <div class="lb-appt-stat-icon completed">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                </div>
+                                <div>
+                                    <span>Completed</span>
+                                    <h3 id="lbApptCompletedCount">05</h3>
+                                    <small>Past visits</small>
+                                </div>
+                            </div>
+
+                            <div class="lb-appt-stat-card">
+                                <div class="lb-appt-stat-icon cancelled">
+                                    <i class="fa-solid fa-calendar-xmark"></i>
+                                </div>
+                                <div>
+                                    <span>Cancelled</span>
+                                    <h3 id="lbApptCancelledCount">01</h3>
+                                    <small>Cancelled visits</small>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+
+
+                    <!-- SECTION 2: APPOINTMENT LIST -->
+                    <section class="lb-appt-list-section">
+
+                        <div class="lb-appt-section-heading">
+                            <div>
+                                <span class="lb-appt-section-label">APPOINTMENT MANAGEMENT</span>
+                                <h3>All Appointments</h3>
+                                <p>View and manage your child's appointment history.</p>
+                            </div>
+                        </div>
+
+                        <!-- SEARCH AND FILTERS -->
+                        <div class="lb-appt-toolbar">
+
+                            <div class="lb-appt-search">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <input type="search" id="lbApptSearch" placeholder="Search doctor or appointment..."
+                                    aria-label="Search appointments">
+                            </div>
+
+                            <div class="lb-appt-filters" id="lbApptFilters">
+                                <button type="button" class="active" data-filter="all">All</button>
+                                <button type="button" data-filter="upcoming">Upcoming</button>
+                                <button type="button" data-filter="completed">Completed</button>
+                                <button type="button" data-filter="cancelled">Cancelled</button>
+                            </div>
+
+                        </div>
+
+                        <!-- APPOINTMENT CARDS -->
+                        <div class="lb-appt-list" id="lbApptList">
+
+                            <!-- Appointment 1 -->
+                            <article class="lb-appt-card" data-status="upcoming" data-child="aarav"
+                                data-search="general health checkup ananya sharma">
+
+                                <div class="lb-appt-date-box">
+                                    <span>DEC</span>
+                                    <strong>05</strong>
+                                    <small>2026</small>
+                                </div>
+
+                                <div class="lb-appt-card-main">
+                                    <div class="lb-appt-card-top">
+                                        <span class="lb-appt-type">GENERAL PEDIATRIC CARE</span>
+                                        <span class="lb-appt-status upcoming">Upcoming</span>
+                                    </div>
+
+                                    <h4>General Health Checkup</h4>
+
+                                    <div class="lb-appt-meta">
+                                        <span><i class="fa-solid fa-user-doctor"></i> Dr. Ananya Sharma</span>
+                                        <span><i class="fa-regular fa-clock"></i> 10:30 AM</span>
+                                        <span><i class="fa-solid fa-location-dot"></i> Main Clinic</span>
+                                    </div>
+
+                                    <div class="lb-appt-card-bottom">
+                                        <span class="lb-appt-child-tag">
+                                            <i class="fa-solid fa-child"></i> Aarav Sharma
+                                        </span>
+
+                                        <div class="lb-appt-actions">
+                                            <button type="button" class="lb-appt-view-btn" data-action="view">View
+                                                Details</button>
+                                            <button type="button" class="lb-appt-more-btn"
+                                                data-action="reschedule">Reschedule</button>
+                                            <button type="button" class="lb-appt-cancel-btn"
+                                                data-action="cancel">Cancel</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <!-- Appointment 2 -->
+                            <article class="lb-appt-card" data-status="upcoming" data-child="aarav"
+                                data-search="nutrition consultation priya nair">
+
+                                <div class="lb-appt-date-box">
+                                    <span>DEC</span>
+                                    <strong>18</strong>
+                                    <small>2026</small>
+                                </div>
+
+                                <div class="lb-appt-card-main">
+                                    <div class="lb-appt-card-top">
+                                        <span class="lb-appt-type">NUTRITION GUIDANCE</span>
+                                        <span class="lb-appt-status upcoming">Upcoming</span>
+                                    </div>
+
+                                    <h4>Child Nutrition Consultation</h4>
+
+                                    <div class="lb-appt-meta">
+                                        <span><i class="fa-solid fa-user-doctor"></i> Dr. Priya Nair</span>
+                                        <span><i class="fa-regular fa-clock"></i> 11:00 AM</span>
+                                        <span><i class="fa-solid fa-location-dot"></i> Main Clinic</span>
+                                    </div>
+
+                                    <div class="lb-appt-card-bottom">
+                                        <span class="lb-appt-child-tag">
+                                            <i class="fa-solid fa-child"></i> Aarav Sharma
+                                        </span>
+
+                                        <div class="lb-appt-actions">
+                                            <button type="button" class="lb-appt-view-btn" data-action="view">View
+                                                Details</button>
+                                            <button type="button" class="lb-appt-more-btn"
+                                                data-action="reschedule">Reschedule</button>
+                                            <button type="button" class="lb-appt-cancel-btn"
+                                                data-action="cancel">Cancel</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <!-- Appointment 3 -->
+                            <article class="lb-appt-card" data-status="completed" data-child="aarav"
+                                data-search="vaccination follow up ananya sharma">
+
+                                <div class="lb-appt-date-box completed-date">
+                                    <span>NOV</span>
+                                    <strong>12</strong>
+                                    <small>2026</small>
+                                </div>
+
+                                <div class="lb-appt-card-main">
+                                    <div class="lb-appt-card-top">
+                                        <span class="lb-appt-type">VACCINATION</span>
+                                        <span class="lb-appt-status completed">Completed</span>
+                                    </div>
+
+                                    <h4>Vaccination Follow-up</h4>
+
+                                    <div class="lb-appt-meta">
+                                        <span><i class="fa-solid fa-user-doctor"></i> Dr. Ananya Sharma</span>
+                                        <span><i class="fa-regular fa-clock"></i> 09:30 AM</span>
+                                        <span><i class="fa-solid fa-location-dot"></i> Main Clinic</span>
+                                    </div>
+
+                                    <div class="lb-appt-card-bottom">
+                                        <span class="lb-appt-child-tag">
+                                            <i class="fa-solid fa-child"></i> Aarav Sharma
+                                        </span>
+
+                                        <div class="lb-appt-actions">
+                                            <button type="button" class="lb-appt-view-btn" data-action="view">View
+                                                Details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <!-- Appointment 4 -->
+                            <article class="lb-appt-card" data-status="cancelled" data-child="aarav"
+                                data-search="routine checkup karthik rao">
+
+                                <div class="lb-appt-date-box cancelled-date">
+                                    <span>OCT</span>
+                                    <strong>20</strong>
+                                    <small>2026</small>
+                                </div>
+
+                                <div class="lb-appt-card-main">
+                                    <div class="lb-appt-card-top">
+                                        <span class="lb-appt-type">ROUTINE CHECKUP</span>
+                                        <span class="lb-appt-status cancelled">Cancelled</span>
+                                    </div>
+
+                                    <h4>Routine Health Checkup</h4>
+
+                                    <div class="lb-appt-meta">
+                                        <span><i class="fa-solid fa-user-doctor"></i> Dr. Karthik Rao</span>
+                                        <span><i class="fa-regular fa-clock"></i> 10:00 AM</span>
+                                        <span><i class="fa-solid fa-location-dot"></i> Main Clinic</span>
+                                    </div>
+
+                                    <div class="lb-appt-card-bottom">
+                                        <span class="lb-appt-child-tag">
+                                            <i class="fa-solid fa-child"></i> Aarav Sharma
+                                        </span>
+
+                                        <div class="lb-appt-actions">
+                                            <button type="button" class="lb-appt-view-btn" data-action="view">View
+                                                Details</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <!-- Diya Appointment -->
+                            <article class="lb-appt-card" data-status="upcoming" data-child="diya"
+                                data-search="infant wellness checkup priya nair">
+
+                                <div class="lb-appt-date-box">
+                                    <span>DEC</span>
+                                    <strong>09</strong>
+                                    <small>2026</small>
+                                </div>
+
+                                <div class="lb-appt-card-main">
+                                    <div class="lb-appt-card-top">
+                                        <span class="lb-appt-type">INFANT WELLNESS</span>
+                                        <span class="lb-appt-status upcoming">Upcoming</span>
+                                    </div>
+
+                                    <h4>Infant Wellness Checkup</h4>
+
+                                    <div class="lb-appt-meta">
+                                        <span><i class="fa-solid fa-user-doctor"></i> Dr. Priya Nair</span>
+                                        <span><i class="fa-regular fa-clock"></i> 09:00 AM</span>
+                                        <span><i class="fa-solid fa-location-dot"></i> Main Clinic</span>
+                                    </div>
+
+                                    <div class="lb-appt-card-bottom">
+                                        <span class="lb-appt-child-tag">
+                                            <i class="fa-solid fa-child"></i> Diya Sharma
+                                        </span>
+
+                                        <div class="lb-appt-actions">
+                                            <button type="button" class="lb-appt-view-btn" data-action="view">View
+                                                Details</button>
+                                            <button type="button" class="lb-appt-more-btn"
+                                                data-action="reschedule">Reschedule</button>
+                                            <button type="button" class="lb-appt-cancel-btn"
+                                                data-action="cancel">Cancel</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+                        <div class="lb-appt-empty" id="lbApptEmpty">
+                            <i class="fa-regular fa-calendar-xmark"></i>
+                            <h4>No Appointments Found</h4>
+                            <p>Try changing your search or appointment filter.</p>
+                        </div>
+
+                        <div class="lb-appt-list-footer">
+                            <span id="lbApptResultCount">Showing 5 appointments</span>
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 3: CALENDAR & UPCOMING VISITS -->
+                    <section class="lb-appt-planner-section">
+
+                        <div class="lb-appt-section-heading">
+                            <div>
+                                <span class="lb-appt-section-label">PLAN AHEAD</span>
+                                <h3>Appointment Planner</h3>
+                                <p>Check scheduled visits and explore your appointment dates.</p>
+                            </div>
+                        </div>
+
+                        <div class="lb-appt-planner-grid">
+
+                            <!-- CALENDAR -->
+                            <div class="lb-appt-calendar-card">
+
+                                <div class="lb-appt-calendar-heading">
+                                    <div>
+                                        <h4 id="lbApptMonthTitle">December 2026</h4>
+                                        <span>Select a date to view appointments</span>
+                                    </div>
+
+                                    <div class="lb-appt-calendar-nav">
+                                        <button type="button" id="lbApptPrevMonth" aria-label="Previous month">
+                                            <i class="fa-solid fa-chevron-left"></i>
+                                        </button>
+                                        <button type="button" id="lbApptNextMonth" aria-label="Next month">
+                                            <i class="fa-solid fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="lb-appt-calendar-grid" id="lbApptCalendar">
+                                    <!-- Generated by JavaScript -->
+                                </div>
+
+                                <div class="lb-appt-calendar-legend">
+                                    <span><i class="lb-calendar-dot scheduled"></i> Appointment</span>
+                                    <span><i class="lb-calendar-dot selected"></i> Selected date</span>
+                                </div>
+
+                                <div class="lb-appt-selected-date" id="lbApptSelectedDate">
+                                    <i class="fa-regular fa-calendar"></i>
+                                    <span>Select a date to see its appointments.</span>
+                                </div>
+
+                            </div>
+
+
+                            <!-- UPCOMING VISITS -->
+                            <div class="lb-appt-upcoming-card">
+
+                                <div class="lb-appt-upcoming-heading">
+                                    <div>
+                                        <span class="lb-appt-section-label">COMING UP</span>
+                                        <h4>Next Visits</h4>
+                                    </div>
+                                    <span class="lb-appt-upcoming-icon">
+                                        <i class="fa-regular fa-clock"></i>
+                                    </span>
+                                </div>
+
+                                <div class="lb-appt-timeline">
+
+                                    <div class="lb-appt-timeline-item">
+                                        <div class="lb-appt-timeline-date">
+                                            <strong>05</strong>
+                                            <span>DEC</span>
+                                        </div>
+                                        <div class="lb-appt-timeline-content">
+                                            <h5>General Health Checkup</h5>
+                                            <p>Dr. Ananya Sharma</p>
+                                            <span><i class="fa-regular fa-clock"></i> 10:30 AM</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="lb-appt-timeline-item">
+                                        <div class="lb-appt-timeline-date">
+                                            <strong>09</strong>
+                                            <span>DEC</span>
+                                        </div>
+                                        <div class="lb-appt-timeline-content">
+                                            <h5>Infant Wellness Checkup</h5>
+                                            <p>Dr. Priya Nair</p>
+                                            <span><i class="fa-regular fa-clock"></i> 09:00 AM</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="lb-appt-timeline-item">
+                                        <div class="lb-appt-timeline-date">
+                                            <strong>18</strong>
+                                            <span>DEC</span>
+                                        </div>
+                                        <div class="lb-appt-timeline-content">
+                                            <h5>Child Nutrition Consultation</h5>
+                                            <p>Dr. Priya Nair</p>
+                                            <span><i class="fa-regular fa-clock"></i> 11:00 AM</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <a href="book-appointment.html" class="lb-appt-plan-link">
+                                    Plan Another Visit <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+                    </section>
+
+                </div>
+            </section>
+
+
+            <!-- APPOINTMENT DETAILS MODAL -->
+            <div class="lb-appt-modal-overlay" id="lbApptDetailsModal">
+                <div class="lb-appt-modal" role="dialog" aria-modal="true" aria-labelledby="lbApptModalTitle">
+
+                    <button type="button" class="lb-appt-modal-close" data-close-modal aria-label="Close">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                    <div class="lb-appt-modal-icon">
+                        <i class="fa-regular fa-calendar-check"></i>
+                    </div>
+
+                    <span class="lb-appt-section-label">APPOINTMENT INFORMATION</span>
+                    <h3 id="lbApptModalTitle">Appointment Details</h3>
+
+                    <div class="lb-appt-modal-info" id="lbApptModalInfo"></div>
+
+                    <button type="button" class="lb-appt-modal-done" data-close-modal>Close Details</button>
+                </div>
+            </div>
+
+
+            <!-- RESCHEDULE MODAL -->
+            <div class="lb-appt-modal-overlay" id="lbApptRescheduleModal">
+                <div class="lb-appt-modal lb-appt-form-modal" role="dialog" aria-modal="true"
+                    aria-labelledby="lbRescheduleTitle">
+
+                    <button type="button" class="lb-appt-modal-close" data-close-modal aria-label="Close">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                    <div class="lb-appt-modal-icon">
+                        <i class="fa-regular fa-calendar-days"></i>
+                    </div>
+
+                    <span class="lb-appt-section-label">CHANGE YOUR VISIT</span>
+                    <h3 id="lbRescheduleTitle">Reschedule Appointment</h3>
+                    <p class="lb-appt-form-description">
+                        Choose a new date and preferred time for this appointment.
+                    </p>
+
+                    <form id="lbApptRescheduleForm">
+                        <input type="hidden" id="lbRescheduleCardId">
+
+                        <label for="lbRescheduleDate">New Appointment Date</label>
+                        <input type="date" id="lbRescheduleDate" required min="2026-11-30">
+
+                        <label for="lbRescheduleTime">Preferred Time</label>
+                        <select id="lbRescheduleTime" required>
+                            <option value="">Select a time</option>
+                            <option>09:00 AM</option>
+                            <option>09:30 AM</option>
+                            <option>10:00 AM</option>
+                            <option>10:30 AM</option>
+                            <option>11:00 AM</option>
+                            <option>11:30 AM</option>
+                            <option>04:00 PM</option>
+                            <option>04:30 PM</option>
+                        </select>
+
+                        <button type="submit" class="lb-appt-modal-done">
+                            Confirm New Date
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+
+            <!-- CANCEL CONFIRMATION MODAL -->
+            <div class="lb-appt-modal-overlay" id="lbApptCancelModal">
+                <div class="lb-appt-modal lb-appt-cancel-modal" role="dialog" aria-modal="true"
+                    aria-labelledby="lbCancelTitle">
+
+                    <div class="lb-appt-cancel-icon">
+                        <i class="fa-solid fa-calendar-xmark"></i>
+                    </div>
+
+                    <h3 id="lbCancelTitle">Cancel Appointment?</h3>
+                    <p>Are you sure you want to cancel this appointment?</p>
+
+                    <div class="lb-appt-cancel-actions">
+                        <button type="button" class="lb-appt-keep-btn" data-close-modal>Keep Appointment</button>
+                        <button type="button" class="lb-appt-confirm-cancel" id="lbApptConfirmCancel">Yes,
+                            Cancel</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STATUS MESSAGE -->
+            <div class="lb-appt-toast" id="lbApptToast" role="status"></div>
+        </main>
+    </div>
+
+    <!-- LOGOUT CONFIRMATION POPUP -->
+    <div class="lb-modal-overlay" id="lbLogoutModal">
+        <div class="lb-logout-modal" role="dialog" aria-modal="true" aria-labelledby="lbLogoutTitle">
+
+            <div class="lb-logout-modal-icon">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </div>
+
+            <h3 id="lbLogoutTitle">Are You Sure?</h3>
+            <p>Do you really want to log out of your parent account?</p>
+
+            <div class="lb-logout-modal-actions">
+                <button type="button" class="lb-logout-cancel" id="lbCancelLogout">
+                    No, Stay
+                </button>
+                <button type="button" class="lb-logout-confirm" id="lbConfirmLogout">
+                    Yes, Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

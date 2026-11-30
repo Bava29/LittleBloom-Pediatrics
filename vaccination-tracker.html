@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+<body>
+
+
+    <div class="lb-dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="lb-sidebar" id="lbSidebar">
+
+            <div class="lb-sidebar-logo">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                </a>
+            </div>
+
+            <div class="lb-sidebar-menu-area">
+
+                <nav class="lb-sidebar-nav">
+                    <a href="dashboard.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-pie-chart"></i>
+                        <span>Dashboard Overview</span>
+                    </a>
+
+                    <a href="my-appointments.html" class="lb-sidebar-link">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>My Appointments</span>
+                    </a>
+
+                    <a href="vaccination-tracker.html" class="lb-sidebar-link active">
+                        <i class="fa-solid fa-syringe"></i>
+                        <span>Vaccination Schedule</span>
+                    </a>
+
+                    <a href="growth-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Growth Records</span>
+                    </a>
+
+                    <a href="health-records.html" class="lb-sidebar-link">
+                        <i class="fa-solid fa-file-medical"></i>
+                        <span>Health Records</span>
+                    </a>
+
+                    <a href="payments.html" class="lb-sidebar-link">
+                        <i class="fa-regular fa-credit-card"></i>
+                        <span>Payments</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="lb-sidebar-bottom">
+
+                <button class="lb-logout-btn" id="lbLogoutBtn" type="button">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- SIDEBAR OVERLAY -->
+        <div class="lb-sidebar-overlay" id="lbSidebarOverlay"></div>
+
+        <!-- MAIN AREA -->
+        <main class="lb-dashboard-main">
+
+            <!-- FIXED HEADER -->
+            <header class="lb-dashboard-header">
+
+                <div class="lb-header-left">
+                    <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Toggle sidebar"
+                        aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div class="lb-header-heading">
+                        <h1>Vaccination Schedule</h1>
+                    </div>
+                </div>
+
+                <div class="lb-header-right">
+
+                    <button class="lb-header-icon-btn lb-notification-btn" type="button" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="lb-notification-count">3</span>
+                    </button>
+
+
+                    <button class="lb-header-icon-btn" id="lbThemeToggle" type="button" aria-label="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <button class="lb-header-icon-btn" id="lbRtlToggle" type="button" aria-label="Toggle RTL direction">
+                        <i class="fa-solid fa-right-left"></i>
+                    </button>
+
+                    <div class="lb-parent-profile">
+                        <img src="images/parent-profile.jpg" alt="Parent profile">
+                        <div class="lb-parent-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Parent Account</span>
+                        </div>
+                    </div>
+
+                </div>
+            </header>
+
+            <!-- DASHBOARD CONTENT PLACEHOLDER -->
+            <section class="lb-dashboard-content">
+
+
+                <!-- VACCINATION TRACKER CONTENT -->
+
+                <div class="lb-vtracker-page">
+
+                    <!-- SECTION 1: CHILD VACCINATION OVERVIEW -->
+                    <section class="lb-vtracker-overview">
+
+                        <div class="lb-vtracker-welcome">
+                            <div>
+                                <span class="lb-vtracker-label">CHILD HEALTH TRACKER</span>
+                                <h2>Vaccination Tracker</h2>
+                                <p>Stay updated with every important vaccination milestone.</p>
+                            </div>
+
+                            <div class="lb-vtracker-child-select">
+                                <label for="vtrackerChild">Select Child</label>
+                                <select id="vtrackerChild">
+                                    <option value="aarav">Aarav Sharma</option>
+                                    <option value="diya">Diya Sharma</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="lb-vtracker-profile-card">
+
+                            <div class="lb-vtracker-child-info">
+                                <div class="lb-vtracker-avatar">
+                                    <img src="images/child-avatar.jpg" alt="Aarav">
+                                </div>
+
+                                <div>
+                                    <span class="lb-vtracker-small-label">VACCINATION PROFILE</span>
+                                    <h3 id="vtrackerChildName">Aarav Sharma</h3>
+                                    <p id="vtrackerChildAge">2 Years 4 Months <span>•</span> Male</p>
+                                </div>
+                            </div>
+
+                            <div class="lb-vtracker-progress">
+                                <div class="lb-vtracker-progress-heading">
+                                    <div>
+                                        <span>Overall Progress</span>
+                                        <h3 id="vtrackerProgressText">75% Completed</h3>
+                                    </div>
+
+                                    <div class="lb-vtracker-progress-number" id="vtrackerPercent">
+                                        75%
+                                    </div>
+                                </div>
+
+                                <div class="lb-vtracker-progress-bar">
+                                    <span id="vtrackerProgressBar" style="width:75%"></span>
+                                </div>
+
+                                <div class="lb-vtracker-progress-footer">
+                                    <span id="vtrackerCompleted">12 Vaccines Completed</span>
+                                    <span id="vtrackerRemaining">4 Remaining</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="lb-vtracker-stats">
+
+                            <div class="lb-vtracker-stat-card">
+                                <div class="lb-vtracker-stat-icon completed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div>
+                                    <span>Completed</span>
+                                    <h3 id="vtrackerCompletedCount">12</h3>
+                                    <small>Vaccines received</small>
+                                </div>
+                            </div>
+
+                            <div class="lb-vtracker-stat-card">
+                                <div class="lb-vtracker-stat-icon upcoming">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div>
+                                    <span>Upcoming</span>
+                                    <h3 id="vtrackerUpcomingCount">3</h3>
+                                    <small>Scheduled doses</small>
+                                </div>
+                            </div>
+
+                            <div class="lb-vtracker-stat-card">
+                                <div class="lb-vtracker-stat-icon pending">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <span>Pending</span>
+                                    <h3 id="vtrackerPendingCount">1</h3>
+                                    <small>To be confirmed</small>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 2: VACCINATION TIMELINE -->
+                    <section class="lb-vtracker-timeline-section">
+
+                        <div class="lb-vtracker-section-heading">
+                            <div>
+                                <span class="lb-vtracker-label">VACCINATION HISTORY</span>
+                                <h3>Vaccine Journey</h3>
+                                <p>Follow your child's vaccination milestones.</p>
+                            </div>
+
+                            <select id="vtrackerFilter">
+                                <option value="all">All Vaccines</option>
+                                <option value="completed">Completed</option>
+                                <option value="upcoming">Upcoming</option>
+                                <option value="pending">Pending</option>
+                            </select>
+                        </div>
+
+                        <div class="lb-vtracker-timeline">
+
+                            <div class="lb-vtracker-age-group">
+                                <div class="lb-vtracker-age-heading">
+                                    <span>01</span>
+                                    <h4>At Birth</h4>
+                                    <small>Newborn protection</small>
+                                </div>
+
+                                <div class="lb-vtracker-vaccines">
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="completed">
+                                        <div class="lb-vtracker-vaccine-icon completed">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>BCG</h5>
+                                            <p>Tuberculosis protection</p>
+                                        </div>
+                                        <span class="lb-vtracker-status completed">Completed</span>
+                                    </div>
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="completed">
+                                        <div class="lb-vtracker-vaccine-icon completed">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>OPV – 0</h5>
+                                            <p>Polio protection</p>
+                                        </div>
+                                        <span class="lb-vtracker-status completed">Completed</span>
+                                    </div>
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="completed">
+                                        <div class="lb-vtracker-vaccine-icon completed">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>Hepatitis B – Birth Dose</h5>
+                                            <p>Hepatitis B protection</p>
+                                        </div>
+                                        <span class="lb-vtracker-status completed">Completed</span>
+                                    </div>
+
+                                </div>
+                            </div>
+
+
+                            <div class="lb-vtracker-age-group">
+                                <div class="lb-vtracker-age-heading">
+                                    <span>02</span>
+                                    <h4>6 Weeks</h4>
+                                    <small>First primary doses</small>
+                                </div>
+
+                                <div class="lb-vtracker-vaccines">
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="completed">
+                                        <div class="lb-vtracker-vaccine-icon completed">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>Pentavalent – 1</h5>
+                                            <p>First dose</p>
+                                        </div>
+                                        <span class="lb-vtracker-status completed">Completed</span>
+                                    </div>
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="completed">
+                                        <div class="lb-vtracker-vaccine-icon completed">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>OPV – 1</h5>
+                                            <p>First dose</p>
+                                        </div>
+                                        <span class="lb-vtracker-status completed">Completed</span>
+                                    </div>
+
+                                </div>
+                            </div>
+
+
+                            <div class="lb-vtracker-age-group">
+                                <div class="lb-vtracker-age-heading">
+                                    <span>03</span>
+                                    <h4>10–14 Weeks</h4>
+                                    <small>Primary dose milestones</small>
+                                </div>
+
+                                <div class="lb-vtracker-vaccines">
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="completed">
+                                        <div class="lb-vtracker-vaccine-icon completed">
+                                            <i class="fas fa-check"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>Pentavalent – 2 & 3</h5>
+                                            <p>Primary doses</p>
+                                        </div>
+                                        <span class="lb-vtracker-status completed">Completed</span>
+                                    </div>
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="upcoming">
+                                        <div class="lb-vtracker-vaccine-icon upcoming">
+                                            <i class="fas fa-calendar"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>PCV Booster</h5>
+                                            <p>Next milestone</p>
+                                        </div>
+                                        <span class="lb-vtracker-status upcoming">Upcoming</span>
+                                    </div>
+
+                                </div>
+                            </div>
+
+
+                            <div class="lb-vtracker-age-group">
+                                <div class="lb-vtracker-age-heading">
+                                    <span>04</span>
+                                    <h4>9–24 Months</h4>
+                                    <small>Booster protection</small>
+                                </div>
+
+                                <div class="lb-vtracker-vaccines">
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="upcoming">
+                                        <div class="lb-vtracker-vaccine-icon upcoming">
+                                            <i class="fas fa-calendar"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>MR – 2</h5>
+                                            <p>Second measles-rubella dose</p>
+                                        </div>
+                                        <span class="lb-vtracker-status upcoming">Upcoming</span>
+                                    </div>
+
+                                    <div class="lb-vtracker-vaccine-item" data-status="pending">
+                                        <div class="lb-vtracker-vaccine-icon pending">
+                                            <i class="fas fa-hourglass-half"></i>
+                                        </div>
+                                        <div class="lb-vtracker-vaccine-info">
+                                            <h5>DPT Booster – 1</h5>
+                                            <p>Confirm with pediatrician</p>
+                                        </div>
+                                        <span class="lb-vtracker-status pending">Pending</span>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="lb-vtracker-note">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Sample tracker data for demonstration. Update vaccine records only after confirming the
+                                child's actual vaccination card.</p>
+                        </div>
+
+                    </section>
+
+
+                    <!-- SECTION 3: NEXT VACCINATION -->
+                    <section class="lb-vtracker-next-section">
+
+                        <div class="lb-vtracker-next-card">
+
+                            <div class="lb-vtracker-next-content">
+                                <span class="lb-vtracker-label">DON'T MISS THE NEXT MILESTONE</span>
+                                <h3>Stay Ready for the Next Vaccine</h3>
+
+                                <p>
+                                    Keep your child's vaccination journey on track.
+                                    Plan the next visit with your pediatrician.
+                                </p>
+
+                                <a href="#" class="lb-vtracker-book-btn">
+                                    Book an Appointment
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+
+                            <div class="lb-vtracker-next-illustration">
+                                <div class="lb-vtracker-next-icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </div>
+                                <span class="lb-vtracker-floating-icon one">
+                                    <i class="fas fa-shield-heart"></i>
+                                </span>
+                                <span class="lb-vtracker-floating-icon two">
+                                    <i class="fas fa-heart"></i>
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- LOGOUT CONFIRMATION POPUP -->
+    <div class="lb-modal-overlay" id="lbLogoutModal">
+        <div class="lb-logout-modal" role="dialog" aria-modal="true" aria-labelledby="lbLogoutTitle">
+
+            <div class="lb-logout-modal-icon">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </div>
+
+            <h3 id="lbLogoutTitle">Are You Sure?</h3>
+            <p>Do you really want to log out of your parent account?</p>
+
+            <div class="lb-logout-modal-actions">
+                <button type="button" class="lb-logout-cancel" id="lbCancelLogout">
+                    No, Stay
+                </button>
+                <button type="button" class="lb-logout-confirm" id="lbConfirmLogout">
+                    Yes, Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

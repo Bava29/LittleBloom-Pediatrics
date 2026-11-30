@@ -1,0 +1,1799 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LittleBloom Pediatrics</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Lato:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ==========================
+     LITTLEBLOOM HEADER
+=========================== -->
+
+    <header class="lb-header">
+
+        <div class="lb-header-container">
+
+            <!-- LOGO -->
+            <a href="index.html" class="lb-logo">
+                <img src="images/logo.png" alt="LittleBloom Pediatrics">
+            </a>
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="lb-desktop-nav">
+
+                <ul class="lb-nav-list">
+
+                    <li class="lb-nav-item lb-home-dropdown">
+                        <a href="index.html" class="lb-nav-link active">
+                            Home <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+
+                        <ul class="lb-dropdown-menu">
+                            <li><a href="index.html">Home 1</a></li>
+                            <li><a href="home-2.html">Home 2</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="about.html" class="lb-nav-link">About</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="services.html" class="lb-nav-link">Services</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="doctors.html" class="lb-nav-link">Doctors</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="vaccination-schedule.html" class="lb-nav-link">
+                            Vaccination Schedule
+                        </a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="contact.html" class="lb-nav-link">Contact</a>
+                    </li>
+
+                    <li class="lb-nav-item">
+                        <a href="dashboard.html" class="lb-nav-link">Dashboard</a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- DESKTOP RIGHT ACTIONS -->
+            <div class="lb-header-actions">
+
+                <!-- DARK MODE -->
+                <button class="lb-header-icon" id="lbDesktopDark" type="button" aria-label="Toggle dark mode"
+                    title="Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- RTL MODE -->
+                <button class="lb-header-icon" id="lbDesktopRtl" type="button" aria-label="Toggle RTL mode"
+                    title="RTL Mode">
+                    <i class="fa-solid fa-right-left"></i>
+                </button>
+
+                <!-- LOGIN -->
+                <a href="login.html" class="lb-login-btn">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Login</span>
+                </a>
+
+            </div>
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="lb-menu-toggle" id="lbMenuToggle" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="lbMobileMenu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+        <!-- MOBILE MENU PANEL -->
+        <div class="lb-mobile-menu" id="lbMobileMenu">
+
+            <!-- MOBILE NAVIGATION -->
+            <nav class="lb-mobile-nav">
+
+                <ul class="lb-mobile-nav-list">
+
+                    <li class="lb-mobile-home-item">
+
+                        <button class="lb-mobile-home-toggle" id="lbHomeToggle" type="button" aria-expanded="false">
+
+                            <span>Home</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </button>
+
+                        <ul class="lb-mobile-dropdown">
+                            <li><a href="index.html">Home 1</a></li>
+                            <li><a href="home-2.html">Home 2</a></li>
+                        </ul>
+
+                    </li>
+
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="vaccination-schedule.html">Vaccination Schedule</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+
+                </ul>
+
+            </nav>
+
+            <!-- MOBILE SETTINGS -->
+            <div class="lb-mobile-settings">
+
+                <button class="lb-mobile-setting-btn" id="lbMobileDark" type="button">
+                    <i class="fa-solid fa-moon"></i>
+                    <span>Dark Mode</span>
+                </button>
+
+                <button class="lb-mobile-setting-btn" id="lbMobileRtl" type="button">
+                    <i class="fa-solid fa-right-left"></i>
+                    <span>RTL Mode</span>
+                </button>
+
+            </div>
+
+            <!-- MOBILE LOGIN -->
+            <a href="login.html" class="lb-mobile-login">
+                <i class="fa-regular fa-user"></i>
+                Login
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+     LITTLEBLOOM BACKGROUND HERO
+========================================= -->
+
+    <section class="lb-bg-hero">
+
+        <!-- Background Overlay -->
+        <div class="lb-bg-overlay"></div>
+
+        <!-- Hero Content -->
+        <div class="lb-bg-container">
+
+            <div class="lb-bg-content">
+
+                <div class="lb-bg-badge">
+                    <i class="fa-solid fa-heart"></i>
+                    Caring Little Ones, Creating Brighter Futures
+                </div>
+
+                <h1>
+                    Big Care for<br>
+                    <span>Little Hearts</span>
+                </h1>
+
+                <p>
+                    Every little smile deserves special care.
+                    Give your child a healthy start with gentle,
+                    trusted and expert pediatric care.
+                </p>
+
+                <div class="lb-bg-buttons">
+
+                    <a href="login.html" class="lb-bg-primary-btn">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        Book an Appointment
+                    </a>
+
+                    <a href="services.html" class="lb-bg-secondary-btn">
+                        Discover Our Care
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Floating Appointment Card -->
+            <div class="lb-bg-appointment-card">
+
+                <div class="lb-bg-card-icon">
+                    <i class="fa-solid fa-user-doctor"></i>
+                </div>
+
+                <div class="lb-bg-card-content">
+                    <span>YOUR CHILD'S HEALTH MATTERS</span>
+                    <h3>Expert Care, Every Step</h3>
+                    <p>Gentle hands. Caring hearts.</p>
+                </div>
+
+                <div class="lb-bg-card-arrow">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Trust Information -->
+            <div class="lb-bg-trust-bar">
+
+                <div class="lb-bg-trust-item">
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <span>Child-Friendly Care</span>
+                </div>
+
+                <div class="lb-bg-trust-item">
+                    <i class="fa-solid fa-syringe"></i>
+                    <span>Safe Vaccinations</span>
+                </div>
+
+                <div class="lb-bg-trust-item">
+                    <i class="fa-solid fa-stethoscope"></i>
+                    <span>Expert Pediatricians</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+     LITTLEBLOOM - OUR PEDIATRIC SERVICES
+========================================= -->
+
+    <section class="lb-services-section" id="services">
+
+        <div class="lb-services-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-services-heading">
+
+                <div class="lb-services-label">
+                    <i class="fa-solid fa-stethoscope"></i>
+                    <span>Our Pediatric Services</span>
+                </div>
+
+                <h2>
+                    Complete Care for Every
+                    <span>Little Milestone</span>
+                </h2>
+
+                <p>
+                    A wide range of child-focused services to support your
+                    child's health, growth and happiness at every stage.
+                </p>
+
+            </div>
+
+
+            <!-- SERVICES GRID -->
+            <div class="lb-services-grid">
+
+                <!-- SERVICE 01 -->
+                <div class="lb-service-card lb-service-pink">
+
+                    <div class="lb-service-image">
+                        <img src="images/service-checkup.jpg" alt="Pediatrician examining a child">
+                    </div>
+
+                    <div class="lb-service-icon">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+
+                    <div class="lb-service-content">
+
+                        <h3>Well-Child Checkups</h3>
+
+                        <p>
+                            Routine health checkups and preventive
+                            care to keep your little one healthy.
+                        </p>
+
+                        <a href="services.html" class="lb-service-btn">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 02 -->
+                <div class="lb-service-card lb-service-blue">
+
+                    <div class="lb-service-image">
+                        <img src="images/service-vaccination.jpg" alt="Child receiving vaccination">
+                    </div>
+
+                    <div class="lb-service-icon">
+                        <i class="fa-solid fa-syringe"></i>
+                    </div>
+
+                    <div class="lb-service-content">
+
+                        <h3>Childhood Vaccinations</h3>
+
+                        <p>
+                            Age-appropriate immunization and
+                            expert vaccine guidance for children.
+                        </p>
+
+                        <a href="vaccination-schedule.html" class="lb-service-btn">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 03 -->
+                <div class="lb-service-card lb-service-yellow">
+
+                    <div class="lb-service-image">
+                        <img src="images/service-newborn.jpg" alt="Newborn baby resting beside teddy bear">
+                    </div>
+
+                    <div class="lb-service-icon">
+                        <i class="fa-solid fa-baby"></i>
+                    </div>
+
+                    <div class="lb-service-content">
+
+                        <h3>Newborn & Infant Care</h3>
+
+                        <p>
+                            Gentle and attentive care for your
+                            baby's earliest and most precious stages.
+                        </p>
+
+                        <a href="services.html" class="lb-service-btn">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICE 04 -->
+                <div class="lb-service-card lb-service-green">
+
+                    <div class="lb-service-image">
+                        <img src="images/service-growth.jpg" alt="Doctor checking child's growth">
+                    </div>
+
+                    <div class="lb-service-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+                    <div class="lb-service-content">
+
+                        <h3>Growth & Development</h3>
+
+                        <p>
+                            Tracking physical growth and
+                            developmental milestones at every age.
+                        </p>
+
+                        <a href="services.html" class="lb-service-btn">
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIEW ALL SERVICES -->
+            <div class="lb-services-footer">
+
+                <span class="lb-services-line"></span>
+
+                <a href="services.html" class="lb-view-services-btn">
+                    View All Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <span class="lb-services-line"></span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+     LITTLEBLOOM - WHY CHOOSE US
+========================================= -->
+
+    <section class="lb-why-section" id="why-choose-us">
+
+        <div class="lb-why-container">
+
+            <!-- LEFT IMAGE AREA -->
+            <div class="lb-why-visual">
+
+                <div class="lb-why-image-frame">
+
+                    <img src="images/why-choose-us.jpg" alt="Pediatrician caring for a happy child">
+
+                </div>
+
+                <!-- Decorative Elements -->
+                <div class="lb-why-yellow-shape"></div>
+
+                <div class="lb-why-floating-heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <!-- Experience Floating Card -->
+                <div class="lb-why-experience">
+
+                    <div class="lb-why-experience-icon">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+
+                    <div>
+                        <h3>Little Smiles</h3>
+                        <p>Our Biggest Achievement</p>
+                    </div>
+
+                </div>
+
+                <!-- Image Caption -->
+                <div class="lb-why-image-caption">
+                    <i class="fa-solid fa-heart"></i>
+                    Every Child Deserves Gentle Care
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CONTENT AREA -->
+            <div class="lb-why-content">
+
+                <div class="lb-why-label">
+                    <i class="fa-solid fa-star"></i>
+                    Why Parents Choose Us
+                </div>
+
+                <h2>
+                    A Trusted Partner in Your Child's
+                    <span>Health Journey</span>
+                </h2>
+
+                <p class="lb-why-description">
+                    Your child's health deserves more than just medical
+                    attention. At LittleBloom, we combine expert pediatric
+                    care with a warm, friendly environment to make every
+                    visit comfortable for both children and parents.
+                </p>
+
+
+                <!-- BENEFITS GRID -->
+                <div class="lb-why-benefits">
+
+                    <!-- BENEFIT 01 -->
+                    <div class="lb-why-benefit">
+
+                        <div class="lb-why-benefit-icon lb-why-icon-blue">
+                            <i class="fa-solid fa-user-doctor"></i>
+                        </div>
+
+                        <div class="lb-why-benefit-text">
+                            <h3>Experienced Pediatricians</h3>
+                            <p>
+                                Skilled doctors dedicated to your
+                                child's health and well-being.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BENEFIT 02 -->
+                    <div class="lb-why-benefit">
+
+                        <div class="lb-why-benefit-icon lb-why-icon-pink">
+                            <i class="fa-solid fa-face-smile"></i>
+                        </div>
+
+                        <div class="lb-why-benefit-text">
+                            <h3>Child-Friendly Environment</h3>
+                            <p>
+                                A welcoming space designed to make
+                                little ones feel comfortable.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BENEFIT 03 -->
+                    <div class="lb-why-benefit">
+
+                        <div class="lb-why-benefit-icon lb-why-icon-yellow">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+
+                        <div class="lb-why-benefit-text">
+                            <h3>Safe & Hygienic Facilities</h3>
+                            <p>
+                                Clean, safe and carefully maintained
+                                healthcare facilities.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BENEFIT 04 -->
+                    <div class="lb-why-benefit">
+
+                        <div class="lb-why-benefit-icon lb-why-icon-green">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+
+                        <div class="lb-why-benefit-text">
+                            <h3>Convenient Appointments</h3>
+                            <p>
+                                Easy appointment booking to make
+                                every visit hassle-free.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CTA AREA -->
+                <div class="lb-why-actions">
+
+                    <a href="doctors.html" class="lb-why-btn">
+                        Meet Our Doctors
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <div class="lb-why-contact">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <div>
+                            <span>Have Questions?</span>
+                            <a href="contact.html">Talk to Our Team</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+     LITTLEBLOOM - VACCINATION SECTION
+========================================= -->
+
+    <section class="lb-vaccine-section" id="vaccination">
+
+        <div class="lb-vaccine-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-vaccine-heading">
+
+                <div class="lb-vaccine-label">
+                    <i class="fa-solid fa-syringe"></i>
+                    <span>Vaccination & Immunization</span>
+                </div>
+
+                <h2>
+                    Stay Protected at
+                    <span>Every Stage</span>
+                </h2>
+
+                <p>
+                    A complete, age-based vaccination schedule to build
+                    strong and long-lasting immunity for your child.
+                </p>
+
+            </div>
+
+
+            <!-- MAIN VACCINATION CONTENT -->
+            <div class="lb-vaccine-main">
+
+
+                <!-- LEFT CHILD IMAGE -->
+                <div class="lb-vaccine-visual">
+
+                    <div class="lb-vaccine-yellow-circle"></div>
+
+                    <div class="lb-vaccine-shield">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+
+                    <div class="lb-vaccine-child-image">
+
+                        <img src="images/vaccination-child.jpg" alt="Happy child celebrating good health">
+
+                    </div>
+
+                    <div class="lb-vaccine-sparkle lb-vaccine-sparkle-one">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div class="lb-vaccine-sparkle lb-vaccine-sparkle-two">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT TIMELINE -->
+                <div class="lb-vaccine-timeline">
+
+                    <div class="lb-vaccine-timeline-line"></div>
+
+
+                    <!-- MILESTONE 01 -->
+                    <div class="lb-vaccine-card lb-vaccine-card-pink">
+
+                        <div class="lb-vaccine-dot"></div>
+
+                        <div class="lb-vaccine-card-inner">
+
+                            <div class="lb-vaccine-age-image">
+                                <img src="images/vaccine-baby-1.jpg" alt="Newborn baby">
+                            </div>
+
+                            <h3>Birth – 6 Months</h3>
+
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Hepatitis B
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    BCG
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Polio (IPV/OPV)
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MILESTONE 02 -->
+                    <div class="lb-vaccine-card lb-vaccine-card-blue">
+
+                        <div class="lb-vaccine-dot"></div>
+
+                        <div class="lb-vaccine-card-inner">
+
+                            <div class="lb-vaccine-age-image">
+                                <img src="images/vaccine-baby-2.jpg" alt="Happy six month old baby">
+                            </div>
+
+                            <h3>6 – 12 Months</h3>
+
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    DTP
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Hepatitis B
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Hib
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Rotavirus
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MILESTONE 03 -->
+                    <div class="lb-vaccine-card lb-vaccine-card-yellow">
+
+                        <div class="lb-vaccine-dot"></div>
+
+                        <div class="lb-vaccine-card-inner">
+
+                            <div class="lb-vaccine-age-image">
+                                <img src="images/vaccine-baby-3.jpg" alt="Toddler playing with toys">
+                            </div>
+
+                            <h3>12 – 24 Months</h3>
+
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    MMR
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Varicella
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Hepatitis A
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Typhoid
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MILESTONE 04 -->
+                    <div class="lb-vaccine-card lb-vaccine-card-green">
+
+                        <div class="lb-vaccine-dot"></div>
+
+                        <div class="lb-vaccine-card-inner">
+
+                            <div class="lb-vaccine-age-image">
+                                <img src="images/vaccine-baby-4.jpg" alt="Happy preschool child">
+                            </div>
+
+                            <h3>2 – 5 Years</h3>
+
+                            <ul>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    DTP Booster
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    MMR Booster
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Chickenpox
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    Influenza (Yearly)
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VACCINATION BENEFITS BAR -->
+            <div class="lb-vaccine-benefits">
+
+                <div class="lb-vaccine-benefit">
+
+                    <div class="lb-vaccine-benefit-icon lb-vaccine-benefit-pink">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+
+                    <div>
+                        <h3>Builds</h3>
+                        <p>Stronger Immunity</p>
+                    </div>
+
+                </div>
+
+
+                <span class="lb-vaccine-divider"></span>
+
+
+                <div class="lb-vaccine-benefit">
+
+                    <div class="lb-vaccine-benefit-icon lb-vaccine-benefit-yellow">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <h3>Prevents</h3>
+                        <p>Serious Illnesses</p>
+                    </div>
+
+                </div>
+
+
+                <span class="lb-vaccine-divider"></span>
+
+
+                <div class="lb-vaccine-benefit">
+
+                    <div class="lb-vaccine-benefit-icon lb-vaccine-benefit-green">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+
+                    <div>
+                        <h3>Age-Wise</h3>
+                        <p>Guidance by Experts</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VACCINATION CTA -->
+            <div class="lb-vaccine-footer">
+
+                <a href="vaccination-schedule.html" class="lb-vaccine-cta">
+
+                    View Full Vaccination Schedule
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+     LITTLEBLOOM - DOCTORS SECTION
+========================================= -->
+
+    <section class="lb-doctors-section" id="doctors">
+
+        <div class="lb-doctors-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-doctors-heading">
+
+                <div class="lb-doctors-label">
+                    <i class="fa-solid fa-user-doctor"></i>
+                    <span>Our Caring Specialists</span>
+                </div>
+
+                <h2>
+                    Meet Our Pediatric
+                    <span>Experts</span>
+                </h2>
+
+                <p>
+                    Meet our compassionate team of pediatric specialists
+                    dedicated to keeping your little ones healthy and happy.
+                </p>
+
+            </div>
+
+
+            <!-- DOCTOR CAROUSEL -->
+            <div class="lb-doctors-carousel">
+
+                <!-- PREVIOUS BUTTON -->
+                <button class="lb-doctor-arrow lb-doctor-prev" type="button" aria-label="Previous doctors">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+
+                <!-- CAROUSEL VIEWPORT -->
+                <div class="lb-doctors-viewport">
+
+                    <div class="lb-doctors-track">
+
+
+                        <!-- DOCTOR 01 -->
+                        <div class="lb-doctor-card lb-doctor-pink">
+
+                            <div class="lb-doctor-image">
+
+                                <img src="images/doctor-1.jpg" alt="Dr. Ananya Sharma">
+
+                                <span class="lb-doctor-number">01</span>
+
+                            </div>
+
+                            <div class="lb-doctor-info">
+
+                                <span class="lb-doctor-specialty">
+                                    Pediatrician
+                                </span>
+
+                                <h3>Dr. Ananya Sharma</h3>
+
+                                <p>
+                                    Specialized in child health,
+                                    preventive care and wellness.
+                                </p>
+
+                                <div class="lb-doctor-experience">
+                                    <i class="fa-solid fa-award"></i>
+                                    <span>10+ Years Experience</span>
+                                </div>
+
+                                <a href="doctors.html" class="lb-doctor-profile-btn">
+                                    View Profile
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DOCTOR 02 -->
+                        <div class="lb-doctor-card lb-doctor-blue">
+
+                            <div class="lb-doctor-image">
+
+                                <img src="images/doctor-2.jpg" alt="Dr. Rahul Mehta">
+
+                                <span class="lb-doctor-number">02</span>
+
+                            </div>
+
+                            <div class="lb-doctor-info">
+
+                                <span class="lb-doctor-specialty">
+                                    Neonatologist
+                                </span>
+
+                                <h3>Dr. Rahul Mehta</h3>
+
+                                <p>
+                                    Focused on newborn care,
+                                    development and early wellness.
+                                </p>
+
+                                <div class="lb-doctor-experience">
+                                    <i class="fa-solid fa-award"></i>
+                                    <span>12+ Years Experience</span>
+                                </div>
+
+                                <a href="doctors.html" class="lb-doctor-profile-btn">
+                                    View Profile
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DOCTOR 03 -->
+                        <div class="lb-doctor-card lb-doctor-yellow">
+
+                            <div class="lb-doctor-image">
+
+                                <img src="images/doctor-3.jpg" alt="Dr. Priya Nair">
+
+                                <span class="lb-doctor-number">03</span>
+
+                            </div>
+
+                            <div class="lb-doctor-info">
+
+                                <span class="lb-doctor-specialty">
+                                    Child Specialist
+                                </span>
+
+                                <h3>Dr. Priya Nair</h3>
+
+                                <p>
+                                    Dedicated to childhood nutrition,
+                                    growth and development.
+                                </p>
+
+                                <div class="lb-doctor-experience">
+                                    <i class="fa-solid fa-award"></i>
+                                    <span>8+ Years Experience</span>
+                                </div>
+
+                                <a href="doctors.html" class="lb-doctor-profile-btn">
+                                    View Profile
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DOCTOR 04 -->
+                        <div class="lb-doctor-card lb-doctor-green">
+
+                            <div class="lb-doctor-image">
+
+                                <img src="images/doctor-4.jpg" alt="Dr. Arjun Kumar">
+
+                                <span class="lb-doctor-number">04</span>
+
+                            </div>
+
+                            <div class="lb-doctor-info">
+
+                                <span class="lb-doctor-specialty">
+                                    Pediatric Specialist
+                                </span>
+
+                                <h3>Dr. Arjun Kumar</h3>
+
+                                <p>
+                                    Committed to preventive care
+                                    and healthy childhoods.
+                                </p>
+
+                                <div class="lb-doctor-experience">
+                                    <i class="fa-solid fa-award"></i>
+                                    <span>9+ Years Experience</span>
+                                </div>
+
+                                <a href="doctors.html" class="lb-doctor-profile-btn">
+                                    View Profile
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- NEXT BUTTON -->
+                <button class="lb-doctor-arrow lb-doctor-next" type="button" aria-label="Next doctors">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+
+            <!-- CAROUSEL DOTS -->
+            <div class="lb-doctors-dots">
+
+                <button class="lb-doctor-dot active" type="button" aria-label="Show first doctor"></button>
+
+                <button class="lb-doctor-dot" type="button" aria-label="Show second doctor"></button>
+
+            </div>
+
+
+            <!-- BOTTOM CTA -->
+            <div class="lb-doctors-bottom">
+
+                <div class="lb-doctors-bottom-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div class="lb-doctors-bottom-content">
+                    <h3>Little Smiles, Expert Care!</h3>
+                    <p>
+                        Our friendly specialists are always here
+                        for your child's healthy future.
+                    </p>
+                </div>
+
+                <a href="doctors.html" class="lb-doctors-team-btn">
+                    Meet Our Full Team
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+     LITTLEBLOOM - PARENT TESTIMONIALS
+========================================= -->
+
+    <section class="lb-testimonials-section" id="testimonials">
+
+        <div class="lb-testimonials-container">
+
+            <!-- DECORATIVE ELEMENTS -->
+            <div class="lb-testimonial-decor lb-decor-heart">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+
+            <div class="lb-testimonial-decor lb-decor-circle"></div>
+            <div class="lb-testimonial-decor lb-decor-blue"></div>
+            <div class="lb-testimonial-decor lb-decor-sparkle">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+
+            <!-- SECTION HEADING -->
+            <div class="lb-testimonials-heading">
+
+                <div class="lb-testimonials-label">
+                    <i class="fa-regular fa-comment-dots"></i>
+                    <span>Parent Testimonials</span>
+                </div>
+
+                <h2>
+                    What Parents Say
+                    <span>About Us</span>
+                </h2>
+
+                <p>
+                    Real experiences from families who trust LittleBloom
+                    for their child's care.
+                </p>
+
+            </div>
+
+
+            <!-- TESTIMONIAL CONTENT -->
+            <div class="lb-testimonials-main">
+
+                <!-- LEFT IMAGE -->
+                <div class="lb-testimonial-visual">
+
+                    <div class="lb-testimonial-image-bg"></div>
+
+                    <img src="images/parent-child.png" alt="Happy mother embracing her child"
+                        class="lb-testimonial-main-image">
+
+                    <div class="lb-testimonial-image-heart">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT TESTIMONIAL -->
+                <div class="lb-testimonial-content">
+
+                    <div class="lb-testimonial-card">
+
+                        <!-- RATING AND QUOTE -->
+                        <div class="lb-testimonial-top">
+
+                            <div class="lb-testimonial-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <div class="lb-testimonial-quote-icon">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                        </div>
+
+
+                        <!-- SLIDER -->
+                        <div class="lb-testimonial-slider">
+
+                            <!-- TESTIMONIAL 01 -->
+                            <div class="lb-testimonial-item active">
+
+                                <p class="lb-testimonial-review">
+                                    "The doctors are so kind and patient,
+                                    who genuinely make my little one feel
+                                    comfortable. I truly trust LittleBloom
+                                    for my child's care."
+                                </p>
+
+                                <div class="lb-testimonial-author">
+
+                                    <img src="images/parent-1.jpg" alt="Mrs. Divya Raman">
+
+                                    <div class="lb-testimonial-author-info">
+
+                                        <h3>Mrs. Divya Raman</h3>
+
+                                        <span>
+                                            Mother of a 4-year-old
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- TESTIMONIAL 02 -->
+                            <div class="lb-testimonial-item">
+
+                                <p class="lb-testimonial-review">
+                                    "We always feel welcomed here.
+                                    The pediatricians explain everything
+                                    clearly and take wonderful care of
+                                    our little daughter."
+                                </p>
+
+                                <div class="lb-testimonial-author">
+
+                                    <img src="images/parent-2.jpg" alt="Mrs. Meera Krishnan">
+
+                                    <div class="lb-testimonial-author-info">
+
+                                        <h3>Mrs. Meera Krishnan</h3>
+
+                                        <span>
+                                            Mother of a 2-year-old
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- TESTIMONIAL 03 -->
+                            <div class="lb-testimonial-item">
+
+                                <p class="lb-testimonial-review">
+                                    "From regular checkups to vaccinations,
+                                    our experience has been wonderful.
+                                    The friendly team makes every visit
+                                    stress-free for our family."
+                                </p>
+
+                                <div class="lb-testimonial-author">
+
+                                    <img src="images/parent-3.jpg" alt="Mr. Aravind Kumar">
+
+                                    <div class="lb-testimonial-author-info">
+
+                                        <h3>Mr. Aravind Kumar</h3>
+
+                                        <span>
+                                            Father of a 5-year-old
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PAGINATION DOTS -->
+                    <div class="lb-testimonial-dots">
+
+                        <button class="lb-testimonial-dot active" type="button" aria-label="Testimonial 1"></button>
+
+                        <button class="lb-testimonial-dot" type="button" aria-label="Testimonial 2"></button>
+
+                        <button class="lb-testimonial-dot" type="button" aria-label="Testimonial 3"></button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION ARROWS -->
+            <button class="lb-testimonial-arrow lb-testimonial-prev" type="button" aria-label="Previous testimonial">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button class="lb-testimonial-arrow lb-testimonial-next" type="button" aria-label="Next testimonial">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section class="lb-experience-section">
+
+        <div class="lb-experience-container">
+
+            <!-- SECTION HEADING -->
+            <div class="lb-experience-heading">
+
+                <div class="lb-testimonials-label">
+                    <i class="fas fa-hospital"></i>
+                    <span>Little Bloom Experience</span>
+                </div>
+
+                <h2>
+                    Big Care for Every
+                    <span>Little Milestone</span>
+                </h2>
+
+                <p>
+                    A warm, child-friendly clinic experience that keeps
+                    your little one comfortable, safe and cared for at every visit.
+                </p>
+
+            </div>
+
+
+            <!-- EXPERIENCE GRID -->
+            <div class="lb-experience-grid">
+
+                <!-- LEFT LARGE CARD -->
+                <div class="lb-experience-card lb-experience-main">
+
+                    <img src="images/clinic-interior.jpg" alt="LittleBloom pediatric clinic interior">
+
+                </div>
+
+
+                <!-- MIDDLE TOP CARD -->
+                <div class="lb-experience-card lb-experience-middle-top">
+
+                    <img src="images/caring-consultation.jpg" alt="Doctor caring for a child">
+
+                    <div class="lb-experience-overlay">
+                        <span class="lb-experience-icon">
+                            <i class="fas fa-stethoscope"></i>
+                        </span>
+                        <span>Caring Consultations</span>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT TOP CARD -->
+                <div class="lb-experience-card lb-experience-right-top">
+
+                    <img src="images/friendly-checkin.jpg" alt="Friendly clinic reception">
+
+                    <div class="lb-experience-overlay">
+                        <span class="lb-experience-icon">
+                            <i class="far fa-calendar-check"></i>
+                        </span>
+                        <span>Easy & Friendly Check-in</span>
+                    </div>
+
+                </div>
+
+
+                <!-- MIDDLE BOTTOM CARD -->
+                <div class="lb-experience-card lb-experience-middle-bottom">
+
+                    <img src="images/safe-vaccination.jpg" alt="Safe vaccination care">
+
+                    <div class="lb-experience-overlay">
+                        <span class="lb-experience-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </span>
+                        <span>Safe Vaccinations</span>
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT BOTTOM FEATURES -->
+                <div class="lb-experience-features">
+
+                    <div class="lb-experience-feature">
+
+                        <div class="lb-feature-icon lb-feature-pink">
+                            <i class="far fa-heart"></i>
+                        </div>
+
+                        <div>
+                            <h4>Gentle Approach</h4>
+                            <p>Care that makes children feel safe and at ease.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="lb-experience-feature">
+
+                        <div class="lb-feature-icon lb-feature-yellow">
+                            <i class="fas fa-users"></i>
+                        </div>
+
+                        <div>
+                            <h4>Parent Involvement</h4>
+                            <p>We keep you informed at every step.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTTOM BUTTON -->
+            <div class="lb-experience-bottom">
+
+                <a href="services.html" class="lb-experience-btn">
+                    Discover Our Care
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION 08 - FINAL APPOINTMENT CTA -->
+    <section class="lb-final-cta">
+
+        <div class="lb-final-cta-container">
+
+            <div class="lb-final-cta-content">
+
+                <span class="lb-final-cta-label">
+                    <i class="fas fa-heart"></i>
+                    YOUR CHILD DESERVES THE BEST
+                </span>
+
+                <h2>
+                    Little Steps Today,
+                    <span>Healthy Tomorrows.</span>
+                </h2>
+
+                <p>
+                    Give your little one the care, attention and
+                    healthy beginning they deserve. Our caring
+                    pediatric team is here for every milestone.
+                </p>
+
+                <div class="lb-final-cta-actions">
+
+                    <a href="contact.html" class="lb-final-btn">
+                        <i class="fas fa-calendar-check"></i>
+                        Book an Appointment
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="tel:+919876543210" class="lb-final-phone">
+                        <span class="lb-phone-icon">
+                            <i class="fas fa-phone"></i>
+                        </span>
+                        <span>
+                            <small>Need assistance?</small>
+                            <strong>+91 98765 43210</strong>
+                        </span>
+                    </a>
+
+                </div>
+
+                <div class="lb-final-trust">
+                    <i class="fas fa-shield-heart"></i>
+                    <span>Gentle Care. Happy Kids. Healthy Futures.</span>
+                </div>
+
+            </div>
+
+            <div class="lb-final-visual">
+
+                <div class="lb-final-image-frame">
+                    <img src="images/appointment-cta.jpg" alt="Pediatric doctor caring for a happy child">
+                </div>
+
+                <div class="lb-final-floating-card">
+                    <span class="lb-final-floating-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </span>
+                    <div>
+                        <strong>Care That Grows With Them</strong>
+                        <p>Here for every little milestone</p>
+                    </div>
+                </div>
+
+                <div class="lb-final-decoration">
+                    <i class="fas fa-plus"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+     LITTLEBLOOM FOOTER
+===================================== -->
+
+    <footer class="lb-footer">
+
+        <div class="lb-footer-main">
+
+            <div class="container lb-footer-container">
+
+                <div class="row gy-5">
+
+                    <!-- COLUMN 1 - ABOUT -->
+                    <div class="col-lg-4 col-md-6">
+
+                        <div class="lb-footer-about">
+
+                            <a href="index.html" class="lb-footer-logo">
+                                <img src="images/logo.png" alt="LittleBloom Pediatrics">
+                            </a>
+
+                            <p>
+                                At LittleBloom Pediatrics, we believe every child
+                                deserves gentle care, a healthy beginning and a
+                                happy childhood. We're here to support your
+                                little one's growth at every step.
+                            </p>
+
+                            <div class="lb-footer-social">
+
+                                <a href="#" aria-label="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+
+                                <a href="#" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+
+                                <a href="#" aria-label="YouTube">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+
+                                <a href="#" aria-label="LinkedIn">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 2 - QUICK LINKS -->
+                    <div class="col-lg-2 col-md-6">
+
+                        <div class="lb-footer-links">
+
+                            <h4>Quick Links</h4>
+
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="services.html">Our Services</a></li>
+                                <li><a href="doctors.html">Our Doctors</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 3 - SERVICES -->
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="lb-footer-links">
+
+                            <h4>Our Services</h4>
+
+                            <ul>
+                                <li>
+                                    <a href="services.html">
+                                        Pediatric Checkups
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Childhood Vaccinations
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Newborn Care
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="services.html">
+                                        Growth Monitoring
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="vaccination-schedule.html">
+                                        Vaccination Schedule
+                                    </a>
+                                </li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COLUMN 4 - CONTACT -->
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="lb-footer-contact">
+
+                            <h4>Get In Touch</h4>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <p>
+                                    Your Clinic Address,<br>
+                                    Coimbatore, Tamil Nadu
+                                </p>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+
+                                <a href="tel:+919876543210">
+                                    +91 98765 43210
+                                </a>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+
+                                <a href="mailto:info@littlebloom.com">
+                                    info@littlebloom.com
+                                </a>
+
+                            </div>
+
+                            <div class="lb-contact-item">
+
+                                <div class="lb-contact-icon">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+
+                                <p>
+                                    Mon - Sat: 9:00 AM - 7:00 PM
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="lb-footer-bottom">
+
+            <div class="container lb-footer-container">
+
+                <div class="lb-footer-bottom-inner">
+
+                    <p>
+                        © 2026 <strong>LittleBloom Pediatrics.</strong>
+                        All Rights Reserved.
+                    </p>
+
+                    <div class="lb-footer-bottom-links">
+
+                        <a href="privacy-policy.html">Privacy Policy</a>
+
+                        <span></span>
+
+                        <a href="terms.html">Terms & Conditions</a>
+
+                    </div>
+
+                    <p class="lb-footer-credit">
+                        Made with <i class="fa-solid fa-heart"></i> for little ones.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
