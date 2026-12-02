@@ -1,6 +1,45 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
+    /* Keep the responsive navigation in sync with the current page. */
+    const pagePath = window.location.pathname.replace(/\/+$/, "") || "/";
+    const currentPath = pagePath === "/"
+        ? new URL("index.html", window.location.href).pathname
+        : pagePath;
+    const desktopActiveLink = document.querySelector(".lb-desktop-nav .lb-nav-link.active");
+    const mobileNav = document.querySelector(".lb-mobile-nav-list");
+
+    function isCurrentPage(link) {
+        const linkPath = new URL(link.getAttribute("href"), window.location.href)
+            .pathname.replace(/\/+$/, "") || "/";
+        return linkPath === currentPath;
+    }
+
+    document.querySelectorAll(".lb-dropdown-menu a, .lb-mobile-dropdown a").forEach(function (link) {
+        const active = isCurrentPage(link);
+        link.classList.toggle("active", active);
+        if (active) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+    });
+
+    if (mobileNav) {
+        mobileNav.querySelectorAll(":scope > li > a").forEach(function (link) {
+            const active = desktopActiveLink &&
+                link.getAttribute("href") === desktopActiveLink.getAttribute("href");
+            link.classList.toggle("active", Boolean(active));
+            if (active) link.setAttribute("aria-current", "page");
+            else link.removeAttribute("aria-current");
+        });
+
+        const homeToggle = mobileNav.querySelector(".lb-mobile-home-toggle");
+        const activeHomePage = mobileNav.querySelector(".lb-mobile-dropdown a.active");
+        if (homeToggle) {
+            homeToggle.classList.toggle("active", Boolean(activeHomePage));
+            if (activeHomePage) homeToggle.setAttribute("aria-current", "page");
+            else homeToggle.removeAttribute("aria-current");
+        }
+    }
+
     /* =================================
        MOBILE MENU TOGGLE
     ================================= */

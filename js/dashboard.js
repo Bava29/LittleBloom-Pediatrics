@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // SIDEBAR ELEMENTS
     const sidebar = document.getElementById("lbSidebar");
     const menuToggle = document.getElementById("lbMenuToggle");
+    const closeSidebarButton = document.getElementById("lbSidebarClose");
     const sidebarOverlay = document.getElementById("lbSidebarOverlay");
 
     function openSidebar() {
@@ -29,6 +30,10 @@ document.addEventListener("DOMContentLoaded", function () {
             openSidebar();
         }
     });
+
+    if (closeSidebarButton) {
+        closeSidebarButton.addEventListener("click", closeSidebar);
+    }
 
     sidebarOverlay.addEventListener("click", closeSidebar);
 
