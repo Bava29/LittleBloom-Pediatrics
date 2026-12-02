@@ -294,6 +294,25 @@ a {
     flex-shrink: 0;
 }
 
+.lb-sidebar-close {
+    display: none;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    place-items: center;
+    border: 1px solid var(--lb-border);
+    border-radius: 50%;
+    background: var(--lb-body-bg);
+    color: var(--lb-primary);
+    font-size: 16px;
+    transition: 0.25s ease;
+}
+
+.lb-sidebar-close:hover {
+    background: var(--lb-primary);
+    color: #FFFFFF;
+}
+
 .lb-sidebar-logo img {
     width: 175px;
     height: auto;
@@ -765,13 +784,15 @@ html.dark-mode .lb-sidebar-help {
 }
 
 html.dark-mode .lb-header-icon-btn,
-html.dark-mode .lb-menu-toggle {
+html.dark-mode .lb-menu-toggle,
+html.dark-mode .lb-sidebar-close {
     background: #223746;
     color: #FFFFFF;
 }
 
 html.dark-mode .lb-header-icon-btn:hover,
-html.dark-mode .lb-menu-toggle:hover {
+html.dark-mode .lb-menu-toggle:hover,
+html.dark-mode .lb-sidebar-close:hover {
     background: var(--lb-secondary);
     color: var(--lb-primary);
 }
@@ -838,6 +859,15 @@ html[dir="rtl"] .lb-sidebar-overlay {
 /* TABLET AND IPAD PRO */
 
 @media (max-width: 1024px) {
+    .lb-sidebar-logo {
+        direction: ltr;
+        justify-content: space-between;
+    }
+
+    .lb-sidebar-close {
+        display: grid;
+    }
+
     .lb-sidebar {
         transform: translateX(-100%);
     }
@@ -7030,4 +7060,469 @@ html.dark-mode #lbPaySearch {
 /* TABLE ROW DIVIDERS */
 html.dark-mode .lb-pay-table tbody tr {
     border-color: #34485A !important;
+}
+
+
+/* IPAD PRO - CENTER LAST HEALTH DOCUMENT CARD */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb-health-documents-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        justify-items: stretch;
+    }
+
+    .lb-health-documents-grid> :last-child {
+        grid-column: 1 / -1 !important;
+        justify-self: center !important;
+        width: 50% !important;
+    }
+
+}
+
+
+/* Center the last dashboard stat card */
+.lb-dashboard-stats .lb-dashboard-stat-card:last-child {
+    grid-column: 1 / -1;
+    width: calc((100% - 14px) / 2);
+    justify-self: center;
+}
+
+
+/* IPAD MINI - CENTER LAST SUMMARY CARD */
+@media (min-width: 701px) and (max-width: 768px) {
+
+    /* My Appointments */
+    .lb-appt-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lb-appt-stat-card:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 14px) / 2);
+        justify-self: center;
+    }
+
+    /* Vaccination Tracker */
+    .lb-vtracker-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lb-vtracker-stat-card:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 14px) / 2);
+        justify-self: center;
+    }
+
+    /* Payments */
+    .lb-pay-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lb-pay-summary-card:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 16px) / 2);
+        justify-self: center;
+    }
+}
+
+
+/* IPAD MINI - CENTER LAST HEALTH DOCUMENT CARD */
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb-health-documents-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lb-health-document-card:last-child {
+        grid-column: 1 / -1;
+        width: 50%;
+        justify-self: center;
+    }
+
+}
+
+
+/* IPAD MINI - GROWTH TABLE WITHOUT SCROLLBAR */
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .lb-growth-table-wrap {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    .lb-growth-table {
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    .lb-growth-table th,
+    .lb-growth-table td {
+        padding: 12px 5px;
+        font-size: 11px;
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+
+    .lb-growth-view-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+}
+
+
+/* IPAD MINI - PAYMENT TABLE COLUMN WIDTH */
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .lb-pay-table {
+        min-width: 1000px;
+        table-layout: fixed;
+    }
+
+    .lb-pay-table th:nth-child(1),
+    .lb-pay-table td:nth-child(1) {
+        width: 155px;
+    }
+
+    .lb-pay-table th:nth-child(2),
+    .lb-pay-table td:nth-child(2) {
+        width: 180px;
+    }
+
+    .lb-pay-table th:nth-child(3),
+    .lb-pay-table td:nth-child(3) {
+        width: 130px;
+    }
+
+    .lb-pay-table th:nth-child(4),
+    .lb-pay-table td:nth-child(4) {
+        width: 120px;
+    }
+
+    .lb-pay-table th:nth-child(5),
+    .lb-pay-table td:nth-child(5) {
+        width: 90px;
+    }
+}
+
+
+/* DASHBOARD STATS - MOBILE FIX */
+
+@media (max-width: 600px) {
+
+    .lb-dashboard-stats {
+        grid-template-columns: 1fr !important;
+        gap: 13px;
+    }
+
+    .lb-dashboard-stats .lb-dashboard-stat-card,
+    .lb-dashboard-stats .lb-dashboard-stat-card:last-child {
+        grid-column: auto !important;
+        width: 100% !important;
+        justify-self: stretch !important;
+        min-width: 0;
+        padding: 17px 18px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .lb-dashboard-stat-icon {
+        flex: 0 0 54px;
+    }
+}
+
+
+/* =====================================
+   MY APPOINTMENTS - MOBILE VIEW FIX
+===================================== */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .lb-dashboard-wrapper,
+    .lb-dashboard-main,
+    .lb-dashboard-content,
+    .lb-appt-page,
+    .lb-appt-summary-section,
+    .lb-appt-list-section,
+    .lb-appt-planner-section {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .lb-dashboard-main {
+        margin: 0;
+    }
+
+    .lb-dashboard-content {
+        padding: 96px 14px 25px;
+    }
+
+    /* Welcome section */
+
+    .lb-appt-welcome {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 18px;
+    }
+
+    .lb-appt-welcome>div {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .lb-appt-welcome h2 {
+        font-size: 26px;
+        line-height: 1.25;
+    }
+
+    .lb-appt-welcome p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .lb-appt-book-btn {
+        width: 100%;
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+    }
+
+    /* Child selection bar */
+
+    .lb-appt-child-bar {
+        width: 100%;
+        min-width: 0;
+        flex-wrap: wrap;
+        gap: 13px;
+        padding: 15px;
+    }
+
+    .lb-appt-child-left {
+        flex: 1 1 100%;
+        min-width: 0;
+        gap: 11px;
+    }
+
+    .lb-appt-child-left>div:last-child {
+        min-width: 0;
+    }
+
+    .lb-appt-child-left h4 {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+
+    .lb-appt-child-bar select {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    /* Appointment statistics */
+
+    .lb-appt-stats-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .lb-appt-stat-card,
+    .lb-appt-stat-card:last-child {
+        width: 100%;
+        min-width: 0;
+        min-height: 88px;
+        grid-column: auto;
+        justify-self: stretch;
+        padding: 16px;
+        gap: 13px;
+    }
+
+    /* Appointment list */
+
+    .lb-appt-toolbar {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 13px;
+    }
+
+    .lb-appt-search {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .lb-appt-filters {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+    }
+
+    .lb-appt-card {
+        width: 100%;
+        min-width: 0;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .lb-appt-card-main {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .lb-appt-card-top,
+    .lb-appt-card-bottom {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .lb-appt-meta {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .lb-appt-actions {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .lb-appt-actions button {
+        flex: 1 1 auto;
+    }
+
+    /* Planner */
+
+    .lb-appt-planner-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .lb-appt-list-section,
+    .lb-appt-calendar-card,
+    .lb-appt-upcoming-card {
+        padding: 17px 14px;
+        min-width: 0;
+    }
+
+    .lb-appt-calendar-grid {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .lb-dashboard-content {
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .lb-appt-welcome h2 {
+        font-size: 24px;
+    }
+
+    .lb-appt-book-btn {
+        padding: 11px 14px;
+        font-size: 14px;
+    }
+
+    .lb-appt-child-bar {
+        padding: 13px;
+    }
+
+    .lb-appt-stat-card {
+        padding: 14px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .lb-appt-filters {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 7px;
+        overflow: visible;
+        border-radius: 14px;
+    }
+
+    .lb-appt-filters button {
+        width: 100%;
+        min-width: 0;
+        padding: 10px 8px;
+        text-align: center;
+        white-space: nowrap;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .lb-health-alert {
+        align-items: flex-start;
+    }
+
+    .lb-health-demo-tag {
+        margin-left: 0 !important;
+        margin-right: auto !important;
+        align-self: flex-start;
+    }
+}
+
+
+/* IPAD PRO - DASHBOARD STAT CARDS */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb-dashboard-stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .lb-dashboard-stats .lb-dashboard-stat-card,
+    .lb-dashboard-stats .lb-dashboard-stat-card:last-child {
+        grid-column: auto !important;
+        width: 100% !important;
+        min-width: 0;
+        justify-self: stretch;
+        padding: 18px 14px;
+        gap: 12px;
+    }
+
+    .lb-dashboard-stat-icon {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 46px;
+        font-size: 19px;
+    }
+
+    .lb-dashboard-stat-card span {
+        font-size: 14px;
+    }
+
+    .lb-dashboard-stat-card h3 {
+        font-size: 24px;
+    }
+
+    .lb-dashboard-stat-card small {
+        font-size: 13px;
+    }
 }

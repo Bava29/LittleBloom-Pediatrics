@@ -387,9 +387,10 @@ img {
     transition: all 0.3s ease;
 }
 
-.lb-dropdown-menu a:hover {
+.lb-dropdown-menu a:hover,
+.lb-dropdown-menu a.active {
     background: var(--lb-header-accent);
-    color: var(--lb-header-text);
+    color: #303B4A;
 }
 
 /* RIGHT ACTIONS */
@@ -657,7 +658,9 @@ html[dir="rtl"] .lb-mobile-menu {
     }
 
     .lb-mobile-nav-list>li>a:hover,
-    .lb-mobile-home-toggle:hover {
+    .lb-mobile-nav-list>li>a.active,
+    .lb-mobile-home-toggle:hover,
+    .lb-mobile-home-toggle.active {
         color: var(--lb-header-hover);
     }
 
@@ -694,7 +697,8 @@ html[dir="rtl"] .lb-mobile-menu {
         border-radius: 7px;
     }
 
-    .lb-mobile-dropdown a:hover {
+    .lb-mobile-dropdown a:hover,
+    .lb-mobile-dropdown a.active {
         background: var(--lb-header-accent);
         color: #303B4A;
     }
@@ -20106,7 +20110,6 @@ html.dark-mode .lb-doctors-team-image .lb-doctors-team-tag {
 
 }
 
-
 /* ==========================================
    IPAD MINI - 576px TO 768px
 ========================================== */
@@ -20891,7 +20894,6 @@ html[dir="rtl"] .lb-services-final-section {
 /* ==========================================
    LITTLEBLOOM - DOCTORS PAGE RESPONSIVE
 ========================================== */
-
 
 /* ==========================================
    IPAD PRO - 769px TO 1024px
@@ -23061,4 +23063,1234 @@ html[dir="rtl"] .lb-services-final-section {
         min-height: 280px;
     }
 
+}
+
+
+/* IPAD PRO - TESTIMONIAL ARROW SIZE */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb-testimonials-main {
+        position: relative;
+        padding-left: 55px;
+        padding-right: 55px;
+    }
+
+    .lb-testimonial-arrow {
+        width: 50px !important;
+        height: 50px !important;
+        font-size: 20px !important;
+        z-index: 10;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .lb-testimonial-prev {
+        left: 0;
+    }
+
+    .lb-testimonial-next {
+        right: 0;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb-testimonial-prev {
+        left: 15px !important;
+    }
+
+    .lb-testimonial-next {
+        right: 15px !important;
+    }
+}
+
+
+/* IPAD PRO - KEEP DESKTOP EXPERIENCE LAYOUT */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb-experience-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .lb-experience-grid {
+        display: grid !important;
+        grid-template-columns: 0.9fr 1fr 1.08fr !important;
+        grid-template-rows: 220px 210px !important;
+        gap: 12px !important;
+    }
+
+    .lb-experience-main {
+        grid-column: 1 !important;
+        grid-row: 1 / 3 !important;
+    }
+
+    .lb-experience-middle-top {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+    }
+
+    .lb-experience-right-top {
+        grid-column: 3 !important;
+        grid-row: 1 !important;
+    }
+
+    .lb-experience-middle-bottom {
+        grid-column: 2 !important;
+        grid-row: 2 !important;
+    }
+
+    .lb-experience-features {
+        grid-column: 3 !important;
+        grid-row: 2 !important;
+        padding: 10px 14px !important;
+    }
+
+    .lb-experience-overlay {
+        left: 8px;
+        bottom: 8px;
+        gap: 6px;
+        padding: 6px 10px 6px 6px;
+        font-size: 14px;
+    }
+
+    .lb-experience-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+}
+
+
+/* IPAD PRO & IPAD MINI - REMOVE EXTRA SIDE SPACING */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .lb-final-cta-container {
+        width: auto !important;
+        max-width: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+}
+
+
+/* IPAD PRO - HERO CLOUD TEXT OVERLAP FIX */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb2-hero-section {
+        min-height: 820px !important;
+        padding: 55px 0 !important;
+        overflow: visible !important;
+    }
+
+    .lb2-hero-cloud {
+        height: 700px !important;
+        padding: 125px 65px 45px !important;
+        transform: translateY(10px) !important;
+    }
+
+    .lb2-hero-heading h1 {
+        line-height: 1.25 !important;
+    }
+}
+
+
+/* IPAD PRO - CLOUD OVERLAP & BOTTOM WAVE FIX */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .lb2-hero-section {
+        min-height: 850px !important;
+        padding: 55px 0 75px !important;
+        overflow: hidden !important;
+    }
+
+    .lb2-hero-cloud {
+        height: 740px !important;
+        padding: 145px 65px 55px !important;
+        transform: translateY(5px) !important;
+        position: relative;
+    }
+
+    .lb2-hero-heading h1 {
+        line-height: 1.28 !important;
+    }
+
+    /* BOTTOM RIGHT CLOUD WAVE */
+    .lb2-hero-cloud::after {
+        content: "";
+        position: absolute;
+        width: 105px;
+        height: 48px;
+        right: 12%;
+        bottom: 13px;
+        background: #fffefd;
+        border-radius: 50%;
+        z-index: 0;
+        pointer-events: none;
+    }
+}
+
+
+/* IPAD PRO & IPAD MINI - CENTER CONTENT WITH ICON */
+@media (min-width: 600px) and (max-width: 1024px) {
+
+    .lb-vax-guide-reminder .lb-vax-reminder-content {
+        align-self: center !important;
+        transform: translateY(0) !important;
+        margin-top: 12px !important;
+    }
+
+}
+
+
+/* IPAD MINI - APPOINTMENT CARD LEFT ALIGNMENT */
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .lb-bg-appointment-card {
+        position: relative !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: 0 !important;
+
+        width: 310px !important;
+        max-width: 100% !important;
+
+        margin: 25px 0 0 !important;
+        transform: none !important;
+    }
+
+    .lb-bg-container {
+        padding-bottom: 65px !important;
+    }
+}
+
+
+/* IPAD MINI - HERO TOP SPACING */
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .lb-bg-container {
+        padding-top: 110px !important;
+    }
+
+}
+
+
+/* IPAD MINI - TESTIMONIAL ARROW FIX */
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb-testimonial-arrow {
+        width: 38px !important;
+        height: 38px !important;
+        font-size: 15px !important;
+        top: 50% !important;
+        transform: translateY(700%) !important;
+        z-index: 10;
+    }
+
+    .lb-testimonial-prev {
+        left: 8px !important;
+    }
+
+    .lb-testimonial-next {
+        right: 8px !important;
+    }
+
+}
+
+
+/* =========================================
+   IPAD MINI - EXPERIENCE SECTION
+   701px to 768px
+========================================= */
+
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb-experience-section {
+        padding: 65px 0 60px;
+    }
+
+    .lb-experience-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 28px;
+    }
+
+    /* SECTION HEADING */
+    .lb-experience-heading {
+        max-width: 650px;
+        margin: 0 auto 32px;
+        padding: 0 10px;
+    }
+
+    .lb-experience-heading h2 {
+        font-size: 38px;
+        line-height: 1.25;
+    }
+
+    .lb-experience-heading p {
+        font-size: 18px;
+        line-height: 1.6;
+        max-width: 580px;
+        margin: 0 auto;
+    }
+
+    /* TWO COLUMN IMAGE LAYOUT */
+    .lb-experience-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        grid-template-rows: 230px 230px 220px auto !important;
+        gap: 14px !important;
+        width: 100%;
+    }
+
+    /* LARGE CLINIC IMAGE */
+    .lb-experience-main {
+        grid-column: 1 !important;
+        grid-row: 1 / 3 !important;
+        min-height: 0;
+    }
+
+    /* CONSULTATION IMAGE */
+    .lb-experience-middle-top {
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+    }
+
+    /* CHECK-IN IMAGE */
+    .lb-experience-right-top {
+        grid-column: 2 !important;
+        grid-row: 2 !important;
+    }
+
+    /* VACCINATION IMAGE */
+    .lb-experience-middle-bottom {
+        grid-column: 1 / 3 !important;
+        grid-row: 3 !important;
+        min-height: 0;
+    }
+
+    /* FEATURE CARD */
+    .lb-experience-features {
+        grid-column: 1 / 3 !important;
+        grid-row: 4 !important;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+
+        min-height: 150px;
+        padding: 20px 25px !important;
+        border-radius: 24px;
+    }
+
+    .lb-experience-feature {
+        flex: 1;
+        gap: 14px;
+        padding: 10px;
+        min-width: 0;
+    }
+
+    .lb-experience-feature:not(:last-child) {
+        border-bottom: none;
+        border-right: 1px solid #e8e9ed;
+    }
+
+    .lb-feature-icon {
+        width: 58px;
+        height: 58px;
+        font-size: 25px;
+    }
+
+    .lb-experience-feature h4 {
+        font-size: 19px;
+        line-height: 1.3;
+    }
+
+    .lb-experience-feature p {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 0;
+    }
+
+    /* IMAGE LABELS */
+    .lb-experience-overlay {
+        left: 10px;
+        bottom: 10px;
+        gap: 7px;
+        padding: 7px 12px 7px 7px;
+        font-size: 14px;
+        max-width: calc(100% - 20px);
+    }
+
+    .lb-experience-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+
+    /* BOTTOM BUTTON */
+    .lb-experience-bottom {
+        justify-content: center;
+        align-items: center;
+        margin-top: 28px;
+    }
+
+}
+
+
+/* IPAD MINI - LAST ROW SIDE BY SIDE */
+
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb-experience-middle-bottom {
+        grid-column: 1 !important;
+        grid-row: 3 !important;
+        min-height: 220px;
+    }
+
+    .lb-experience-features {
+        grid-column: 2 !important;
+        grid-row: 3 !important;
+
+        min-height: 220px;
+        padding: 15px !important;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .lb-experience-feature {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 0;
+    }
+
+    .lb-experience-feature:not(:last-child) {
+        border-bottom: 1px solid #e8e9ed;
+        border-right: none;
+    }
+
+    .lb-feature-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 22px;
+    }
+
+    .lb-experience-feature h4 {
+        font-size: 17px;
+        margin-bottom: 4px;
+    }
+
+    .lb-experience-feature p {
+        font-size: 14px;
+        line-height: 1.4;
+        margin-bottom: 0;
+    }
+}
+
+
+/* IPAD MINI - INCREASE HERO CLOUD WIDTH */
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb2-hero-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 5px !important;
+    }
+
+    .lb2-hero-cloud {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 auto !important;
+        padding-left: 48px !important;
+        padding-right: 48px !important;
+    }
+
+    .lb2-cloud-shape {
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+}
+
+
+/* IPAD MINI - CONTACT TEXT ONLY LEFT ALIGN */
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .lb2-visit-contact-note>div:last-child {
+        text-align: left !important;
+    }
+
+}
+
+
+/* IPAD MINI - INCREASE STORY CIRCLE SIZE */
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb-about-story-years {
+        width: 125px !important;
+        height: 125px !important;
+        min-width: 125px;
+        left: -5px !important;
+        bottom: 18px !important;
+        padding: 10px !important;
+        border-width: 6px !important;
+        gap: 2px;
+    }
+
+    .lb-about-story-years i {
+        font-size: 19px !important;
+        margin-bottom: 2px !important;
+    }
+
+    .lb-about-story-years strong {
+        font-size: 19px !important;
+        line-height: 1.2;
+    }
+
+    .lb-about-story-years span {
+        font-size: 12px !important;
+        white-space: nowrap;
+    }
+
+}
+
+
+/* DOCTOR EXPERTISE - IPAD MINI */
+@media (min-width: 701px) and (max-width: 768px) {
+
+    .lb-doctor-expertise-layout {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        grid-template-areas:
+            "visual visual"
+            "left right" !important;
+        align-items: start;
+        gap: 35px 25px !important;
+    }
+
+    /* Image - Top Center */
+    .lb-doctor-expertise-visual {
+        grid-area: visual !important;
+        width: 75% !important;
+        max-width: 480px;
+        margin: 0 auto !important;
+    }
+
+    /* Left Side - 3 Points */
+    .lb-doctor-expertise-side:first-of-type {
+        grid-area: left !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px !important;
+    }
+
+    /* Right Side - 3 Points */
+    .lb-doctor-expertise-side:last-of-type {
+        grid-area: right !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 28px !important;
+    }
+
+    .lb-doctor-expertise-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px !important;
+    }
+
+    .lb-doctor-expertise-icon {
+        width: 48px !important;
+        height: 48px !important;
+        min-width: 48px;
+        flex-shrink: 0;
+    }
+}
+
+
+/* VACCINATION REMINDER - IPAD MINI */
+@media (min-width: 768px) and (max-width: 820px) {
+
+    .lb-vax-reminder-container {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        grid-template-areas:
+            "content"
+            "card" !important;
+        gap: 40px !important;
+        align-items: start !important;
+    }
+
+    /* Left content - Top */
+    .lb-vax-reminder-content {
+        grid-area: content !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Reminder card - Bottom */
+    .lb-vax-reminder-card {
+        grid-area: card !important;
+        width: 100% !important;
+        max-width: 550px;
+        margin: 0 auto !important;
+        padding: 30px !important;
+    }
+
+    .lb-vax-reminder-content h2 {
+        font-size: 36px !important;
+    }
+
+    .lb-vax-reminder-content>p {
+        max-width: 650px;
+    }
+}
+
+
+/* MOBILE HERO - TOP SPACING */
+@media (max-width: 600px) {
+    .lb-bg-container {
+        padding-top: 100px !important;
+    }
+}
+
+
+/* MOBILE - REDUCE SPACE BETWEEN VACCINE BENEFITS */
+@media (max-width: 600px) {
+
+    .lb-vaccine-benefits {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start !important;
+        align-items: stretch;
+        gap: 18px !important;
+        padding: 25px 22px;
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .lb-vaccine-benefit {
+        flex: 0 0 auto !important;
+        width: 100%;
+        min-height: 0 !important;
+        margin: 0 !important;
+        justify-content: flex-start;
+    }
+
+}
+
+
+/* MOBILE - DOCTOR CAROUSEL WIDTH & ARROWS */
+@media (max-width: 600px) {
+
+    .lb-doctors-carousel {
+        gap: 6px !important;
+        align-items: center;
+    }
+
+    .lb-doctors-viewport {
+        flex: 1 1 auto;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .lb-doctors-track {
+        gap: 10px !important;
+    }
+
+    .lb-doctor-card {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+    }
+
+    /* Circular navigation arrows */
+    .lb-doctor-arrow {
+        width: 34px !important;
+        height: 34px !important;
+        min-width: 34px;
+        flex: 0 0 34px !important;
+        padding: 0 !important;
+        border-radius: 50% !important;
+        font-size: 14px !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .lb-doctor-arrow i {
+        font-size: 14px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+
+    .lb-doctors-carousel {
+        gap: 5px !important;
+    }
+
+    .lb-doctor-arrow {
+        width: 31px !important;
+        height: 31px !important;
+        min-width: 31px;
+        flex-basis: 31px !important;
+    }
+
+}
+
+
+/* MOBILE - TESTIMONIAL CLEANUP */
+@media (max-width: 600px) {
+
+    /* Hide navigation arrows */
+    .lb-testimonial-arrow {
+        display: none !important;
+    }
+
+    /* Reduce star size */
+    .lb-testimonial-stars {
+        font-size: 25px !important;
+        gap: 6px !important;
+    }
+
+    /* Reduce quotation icon size */
+    .lb-testimonial-quote-icon {
+        font-size: 40px !important;
+    }
+
+    /* Keep rating row neatly aligned */
+    .lb-testimonial-top {
+        align-items: center;
+        margin-bottom: 18px;
+    }
+
+}
+
+
+/* LITTLEBLOOM EXPERIENCE - MOBILE FIX */
+@media (max-width: 600px) {
+
+    .lb-experience-section {
+        padding: 55px 0 50px !important;
+    }
+
+    .lb-experience-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 16px !important;
+    }
+
+    /* Heading */
+    .lb-experience-heading {
+        width: 100%;
+        margin: 0 auto 28px !important;
+        padding: 0 4px !important;
+        text-align: center;
+    }
+
+    .lb-experience-label {
+        font-size: 14px !important;
+        padding: 8px 15px !important;
+        gap: 7px;
+        margin-bottom: 15px;
+    }
+
+    .lb-experience-label i {
+        font-size: 16px !important;
+    }
+
+    .lb-experience-heading h2 {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 14px !important;
+    }
+
+    .lb-experience-heading h2 span {
+        display: inline-block;
+        padding: 5px 13px !important;
+        border-radius: 35px;
+        white-space: normal;
+    }
+
+    .lb-experience-heading p {
+        font-size: 17px !important;
+        line-height: 1.55 !important;
+        max-width: 100%;
+        margin: 0 auto !important;
+    }
+
+    /* Images - single column */
+    .lb-experience-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-rows: auto !important;
+        gap: 14px !important;
+        width: 100% !important;
+    }
+
+    .lb-experience-main,
+    .lb-experience-middle-top,
+    .lb-experience-right-top,
+    .lb-experience-middle-bottom {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+        width: 100% !important;
+        height: 235px !important;
+        min-height: 0 !important;
+    }
+
+    .lb-experience-main {
+        height: 260px !important;
+    }
+
+    .lb-experience-card {
+        width: 100% !important;
+        border-radius: 20px !important;
+    }
+
+    .lb-experience-card img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    /* Image labels */
+    .lb-experience-overlay {
+        left: 10px !important;
+        right: 10px;
+        bottom: 10px !important;
+        max-width: calc(100% - 20px);
+        gap: 8px;
+        padding: 7px 12px 7px 7px !important;
+        font-size: 14px !important;
+    }
+
+    .lb-experience-icon {
+        width: 36px !important;
+        height: 36px !important;
+        font-size: 16px !important;
+    }
+
+    /* Feature card */
+    .lb-experience-features {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+        width: 100% !important;
+        padding: 14px 18px !important;
+        border-radius: 20px !important;
+        gap: 8px !important;
+    }
+
+    .lb-experience-feature {
+        flex: 1 1 100% !important;
+        gap: 13px !important;
+        padding: 12px 0 !important;
+    }
+
+    .lb-experience-feature:not(:last-child) {
+        border-right: none !important;
+        border-bottom: 1px solid #e8e9ed !important;
+    }
+
+    .lb-feature-icon {
+        width: 48px !important;
+        height: 48px !important;
+        font-size: 21px !important;
+    }
+
+    .lb-experience-feature h4 {
+        font-size: 18px !important;
+    }
+
+    .lb-experience-feature p {
+        font-size: 15px !important;
+    }
+
+    /* Bottom button */
+    .lb-experience-bottom {
+        margin-top: 22px !important;
+        align-items: center !important;
+    }
+
+    .lb-experience-btn {
+        width: 100% !important;
+        padding: 13px 20px !important;
+        font-size: 17px !important;
+        justify-content: center !important;
+        gap: 12px !important;
+    }
+}
+
+/* Extra small mobile */
+@media (max-width: 380px) {
+
+    .lb-experience-heading h2 {
+        font-size: 29px !important;
+    }
+
+    .lb-experience-heading p {
+        font-size: 16px !important;
+    }
+
+    .lb-experience-main {
+        height: 230px !important;
+    }
+
+    .lb-experience-middle-top,
+    .lb-experience-right-top,
+    .lb-experience-middle-bottom {
+        height: 210px !important;
+    }
+}
+
+
+/* MOBILE - EXPERIENCE FEATURES CARD SPACING */
+@media (max-width: 600px) {
+
+    .lb-experience-features {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: stretch !important;
+        gap: 0 !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 12px 18px !important;
+        margin: 0 !important;
+        overflow: visible !important;
+    }
+
+    .lb-experience-feature {
+        display: flex !important;
+        flex: 0 0 auto !important;
+        align-items: center !important;
+        width: 100% !important;
+        min-height: 0 !important;
+        padding: 14px 0 !important;
+        margin: 0 !important;
+        gap: 12px !important;
+    }
+
+    .lb-experience-feature:not(:last-child) {
+        border-bottom: 1px solid #e8e9ed !important;
+        border-right: none !important;
+    }
+
+    .lb-feature-icon {
+        flex: 0 0 46px !important;
+        width: 46px !important;
+        height: 46px !important;
+    }
+
+    .lb-experience-feature>div:last-child {
+        flex: 1;
+        min-width: 0;
+    }
+
+}
+
+
+/* =========================================
+   HOME 2 - MOBILE HERO CLOUD FIX
+========================================= */
+
+@media (max-width: 600px) {
+
+    .lb2-hero-section {
+        height: auto !important;
+        min-height: auto !important;
+        padding: 35px 0 45px !important;
+        overflow: hidden;
+    }
+
+    .lb2-hero-container {
+        width: 100%;
+        padding: 0 10px !important;
+        justify-content: center;
+    }
+
+    .lb2-hero-cloud {
+        width: 100% !important;
+        max-width: 390px !important;
+        height: auto !important;
+        min-height: 620px !important;
+        margin: 0 auto;
+        padding: 68px 24px 55px !important;
+        transform: none !important;
+        box-sizing: border-box;
+    }
+
+    .lb2-cloud-shape {
+        position: absolute;
+        inset: 0;
+        width: 100% !important;
+        height: 100% !important;
+        display: block;
+    }
+
+    .lb2-trust-label {
+        max-width: 100%;
+        gap: 8px;
+        padding: 8px 13px;
+        margin-bottom: 17px;
+        font-size: 14px;
+    }
+
+    .lb2-hero-heading h1 {
+        font-size: 34px !important;
+        line-height: 1.25 !important;
+        letter-spacing: -0.5px;
+    }
+
+    .lb2-hero-heading h1 span {
+        display: inline-block;
+        max-width: 100%;
+        padding: 4px 10px 6px;
+        white-space: normal;
+    }
+
+    .lb2-hero-description {
+        max-width: 100%;
+        margin: 16px auto 20px;
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+    .lb2-hero-buttons {
+        display: flex;
+        flex-direction: column !important;
+        align-items: center;
+        gap: 11px;
+        margin-bottom: 22px;
+    }
+
+    .lb2-btn-primary,
+    .lb2-btn-outline {
+        width: 100%;
+        max-width: 270px;
+        min-height: 50px;
+        padding: 0 12px;
+        font-size: 15px;
+        justify-content: center;
+    }
+
+    .lb2-hero-features {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        gap: 0;
+    }
+
+    .lb2-feature-item {
+        min-width: 0;
+        padding: 0 4px;
+        border-right: 1px solid #e3e5ed;
+    }
+
+    .lb2-feature-item:last-child {
+        border-right: none;
+    }
+
+    .lb2-feature-icon {
+        width: 42px;
+        height: 42px;
+        margin-bottom: 7px;
+        font-size: 21px;
+    }
+
+    .lb2-feature-item h4 {
+        font-size: 13px;
+        line-height: 1.3;
+        overflow-wrap: break-word;
+    }
+
+    .lb2-cloud-heart {
+        left: 12px;
+        top: 35%;
+        font-size: 23px;
+    }
+
+    .lb2-cloud-spark {
+        right: 12px;
+        top: 32%;
+        font-size: 19px;
+    }
+}
+
+/* EXTRA SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .lb2-hero-container {
+        padding: 0 7px !important;
+    }
+
+    .lb2-hero-cloud {
+        min-height: 610px !important;
+        padding: 65px 21px 48px !important;
+    }
+
+    .lb2-hero-heading h1 {
+        font-size: 31px !important;
+    }
+
+    .lb2-hero-description {
+        font-size: 15px;
+    }
+
+    .lb2-btn-primary,
+    .lb2-btn-outline {
+        max-width: 255px;
+        font-size: 14px;
+    }
+
+    .lb2-feature-item {
+        padding: 0 3px;
+    }
+
+    .lb2-feature-item h4 {
+        font-size: 12px;
+    }
+
+    .lb2-feature-icon {
+        width: 39px;
+        height: 39px;
+        font-size: 19px;
+    }
+}
+
+
+/* HOME 2 - REMOVE CLOUD EFFECT ON MOBILE ONLY */
+
+@media (max-width: 600px) {
+
+    .lb2-hero-section {
+        min-height: auto !important;
+        padding: 65px 0 45px !important;
+        overflow: hidden !important;
+    }
+
+    .lb2-hero-cloud {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        padding: 35px 20px 30px !important;
+        margin: 0 auto !important;
+        transform: none !important;
+        background: transparent !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        filter: none !important;
+        isolation: auto !important;
+    }
+
+    /* Hide cloud SVG */
+    .lb2-cloud-shape {
+        display: none !important;
+    }
+
+    /* Remove decorative cloud waves */
+    .lb2-hero-cloud::before,
+    .lb2-hero-cloud::after {
+        display: none !important;
+        content: none !important;
+    }
+
+    .lb2-hero-cloud> :not(.lb2-cloud-shape) {
+        position: relative;
+        z-index: 2;
+    }
+
+    .lb2-cloud-heart,
+    .lb2-cloud-spark {
+        display: none !important;
+    }
+}
+
+
+/* HOME 2 HERO - MOBILE TEXT VISIBILITY FIX */
+
+@media (max-width: 600px) {
+
+    /* Darken background image */
+    .lb2-hero-overlay {
+        background: rgba(10, 25, 42, 0.58) !important;
+    }
+
+    /* Main heading */
+    .lb2-hero-heading h1 {
+        color: #ffffff !important;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Highlighted heading */
+    .lb2-hero-heading h1 span {
+        color: #102d60 !important;
+        background: #ffcf42 !important;
+        text-shadow: none !important;
+    }
+
+    /* Description */
+    .lb2-hero-description {
+        color: #ffffff !important;
+        font-weight: 500 !important;
+        text-shadow: 0 1px 5px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Feature text */
+    .lb2-hero-cloud {
+        color: #ffffff !important;
+    }
+
+    .lb2-hero-cloud p,
+    .lb2-hero-cloud h4,
+    .lb2-hero-cloud h5 {
+        color: #ffffff !important;
+        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Trust label */
+    .lb2-trust-label {
+        color: #073e78 !important;
+        background: #e5f1ff !important;
+        text-shadow: none !important;
+    }
+}
+
+
+/* DOCTOR EXPERTISE - MOBILE FLOATING CARD POSITION */
+
+@media (max-width: 575px) {
+    .lb-doctor-expertise-visual {
+        overflow: visible !important;
+    }
+
+    .lb-doctor-expertise-floating {
+        left: 10px !important;
+        right: auto !important;
+        bottom: 65px !important;
+        max-width: calc(100% - 20px);
+        padding: 13px 16px !important;
+    }
+
+    html[dir="rtl"] .lb-doctor-expertise-floating {
+        left: auto !important;
+        right: 10px !important;
+    }
 }
