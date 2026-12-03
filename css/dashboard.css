@@ -7526,3 +7526,24 @@ html.dark-mode .lb-pay-table tbody tr {
         font-size: 13px;
     }
 }
+
+
+/* DESKTOP - ALIGN ALL THREE DASHBOARD STAT CARDS IN ONE ROW */
+@media (min-width: 1025px) {
+
+    .lb-dashboard-stats {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 20px !important;
+        align-items: stretch;
+    }
+
+    .lb-dashboard-stats .lb-dashboard-stat-card,
+    .lb-dashboard-stats .lb-dashboard-stat-card:last-child {
+        grid-column: auto !important;
+        width: 100% !important;
+        min-width: 0;
+        justify-self: stretch !important;
+    }
+
+}

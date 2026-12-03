@@ -24294,3 +24294,9 @@ html[dir="rtl"] .lb-services-final-section {
         right: 10px !important;
     }
 }
+
+
+.lb-vax-guide-reminder .lb-vax-reminder-content p {
+    color: #D9E4F0 !important;
+    opacity: 1;
+}
