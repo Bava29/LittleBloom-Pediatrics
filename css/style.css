@@ -19165,7 +19165,7 @@ html.dark-mode .lb-doctors-team-image .lb-doctors-team-tag {
     }
 
     .lb-about-team-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: 18px;
     }
 
@@ -24299,4 +24299,19 @@ html[dir="rtl"] .lb-services-final-section {
 .lb-vax-guide-reminder .lb-vax-reminder-content p {
     color: #D9E4F0 !important;
     opacity: 1;
+}
+
+
+/* MOBILE - HERO TOP SPACING */
+@media (max-width: 575px) {
+
+    .lb-page-hero {
+        min-height: 390px;
+        padding: 115px 20px 65px;
+    }
+
+    .lb-page-hero-content {
+        transform: translateY(0);
+    }
+
 }
